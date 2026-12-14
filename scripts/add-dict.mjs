@@ -54,7 +54,7 @@ const START = '// add-dict:start'
 const END = '// add-dict:end'
 const OPTIONAL_WORD_FIELDS = ['usphone', 'ukphone', 'notation', 'speakAs', 'example', 'exampleTrans']
 const LANGUAGES = ['en', 'romaji', 'zh', 'ja', 'code', 'de', 'kk', 'hapin', 'id']
-const LANGUAGE_CATEGORIES = ['en', 'ja', 'de', 'code', 'kk', 'id', 'ai']
+const LANGUAGE_CATEGORIES = ['en', 'ja', 'de', 'code', 'kk', 'id', 'ai', 'sentence']
 const PHONETIC_DELAY = 250
 
 function fail(msg) {

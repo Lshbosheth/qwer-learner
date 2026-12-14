@@ -4288,6 +4288,17 @@ const customDicts: DictionaryResource[] = [
     language: 'en',
     languageCategory: 'en',
   },
+  {
+    id: 'xiaona-english-sentences',
+    name: '小娜英语课 · 句子',
+    description: '英语课逐日积累的句子练习',
+    category: '个人英语',
+    tags: ['英语课', '打字练习', '句子'],
+    url: '/dicts/xiaona_english_sentences.json',
+    length: 4,
+    language: 'en',
+    languageCategory: 'sentence',
+  },
 ]
 // add-dict:end
 

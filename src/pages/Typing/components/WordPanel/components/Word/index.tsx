@@ -48,6 +48,14 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
   const currentLanguage = useAtomValue(currentDictInfoAtom).language
   const currentLanguageCategory = useAtomValue(currentDictInfoAtom).languageCategory
   const currentChapter = useAtomValue(currentChapterAtom)
+  const htmlLang =
+    currentLanguageCategory === 'sentence'
+      ? ['en', 'ja', 'de', 'kk', 'id', 'zh'].includes(currentLanguage)
+        ? currentLanguage
+        : 'en'
+      : currentLanguageCategory !== 'code'
+      ? currentLanguageCategory
+      : 'en'
 
   const [showTipAlert, setShowTipAlert] = useState(false)
   const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
@@ -280,13 +288,30 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
     }
   }, [wordState.wrongCount, dispatch])
 
+  const renderDisplayWord = () => {
+    const groups: JSX.Element[] = []
+    let letters: JSX.Element[] = []
+    const flush = () => {
+      if (letters.length === 0) return
+      groups.push(
+        <span key={`word-${groups.length}`} className="inline-flex whitespace-nowrap">
+          {letters}
+        </span>,
+      )
+      letters = []
+    }
+    wordState.displayWord.split('').forEach((t, index) => {
+      letters.push(<Letter key={`${index}-${t}`} letter={t} visible={getLetterVisible(index)} state={wordState.letterStates[index]} />)
+      if (t === EXPLICIT_SPACE) flush()
+    })
+    flush()
+    return groups
+  }
+
   return (
     <>
       <InputHandler updateInput={updateInput} />
-      <div
-        lang={currentLanguageCategory !== 'code' ? currentLanguageCategory : 'en'}
-        className="flex flex-col items-center justify-center pb-1 pt-4"
-      >
+      <div lang={htmlLang} className="flex flex-col items-center justify-center pb-1 pt-4">
         {['romaji', 'hapin'].includes(currentLanguage) && word.notation && <Notation notation={word.notation} />}
         <div
           className={`tooltip-info relative w-fit bg-transparent p-0 leading-normal shadow-none dark:bg-transparent ${
@@ -297,11 +322,11 @@ export default function WordComponent({ word, onFinish }: { word: Word; onFinish
           <div
             onMouseEnter={() => handleHoverWord(true)}
             onMouseLeave={() => handleHoverWord(false)}
-            className={`flex items-center ${isTextSelectable && 'select-all'} justify-center ${wordState.hasWrong ? style.wrong : ''}`}
+            className={`flex max-w-[calc(100vw-12rem)] flex-wrap items-center ${isTextSelectable && 'select-all'} justify-center ${
+              wordState.hasWrong ? style.wrong : ''
+            }`}
           >
-            {wordState.displayWord.split('').map((t, index) => {
-              return <Letter key={`${index}-${t}`} letter={t} visible={getLetterVisible(index)} state={wordState.letterStates[index]} />
-            })}
+            {renderDisplayWord()}
           </div>
           {pronunciationIsOpen && (
             <div className="absolute -right-12 top-1/2 h-9 w-9 -translate-y-1/2 transform ">

@@ -16,6 +16,7 @@ const options: LanguageTabOption[] = [
   { id: 'en', name: '英语', flag: enFlag },
   { id: 'code', name: 'Code', flag: codeFlag },
   { id: 'ai', name: 'AI', emoji: '🤖' },
+  { id: 'sentence', name: '句子', emoji: '💬' },
 ]
 
 export function LanguageTabSwitcher() {

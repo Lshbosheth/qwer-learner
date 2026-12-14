@@ -153,6 +153,12 @@ node scripts/add-dict.mjs words.json \
 - `--dry-run`：只校验并预览，不写文件
 - `--force`：覆盖不是由该脚本登记的同名词库文件
 
+句子词库：把 `--language-category` 设为 `sentence`，`name` 直接写完整句子（支持空格、大小写和英文标点），`trans` 写中文翻译即可，例如：
+
+```sh
+node scripts/add-dict.mjs sentences.json --id my_sentences --name "我的句子" --language en --language-category sentence
+```
+
 输入文件支持字段：`name`（必填）、`trans`（必填，字符串数组或单个字符串），可选 `usphone`、`ukphone`、`notation`、`speakAs`、`example`、`exampleTrans`。写完后运行 `node scripts/ai-daily.mjs validate`（校验 AI 词表）和 `yarn build` 确认无回归即可提交 PR。
 
 ## 别忘了，在任何步骤遇到困难时，你都可以转向 qwer learner 社区寻求帮助。我们是一个非常友好的社区，随时欢迎你的加入！🤝
