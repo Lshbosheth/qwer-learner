@@ -1,5 +1,5 @@
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { fetchMiMoTTS, playMiMoTTS } from '@/utils/mimoTTS'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 // 一段极小的合法 base64（1 字节），仅用于构造 Blob URL
 const FAKE_BASE64 = 'AAAA'

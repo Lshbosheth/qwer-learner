@@ -23,9 +23,7 @@ function Phonetic({ word }: PhoneticProps) {
       }`}
     >
       {primary && primary.length > 1 && <span>{`${primaryLabel}: [${primary}]`}</span>}
-      {(!primary || primary.length <= 1) && secondary && secondary.length > 1 && (
-        <span>{`${secondaryLabel}: [${secondary}]`}</span>
-      )}
+      {(!primary || primary.length <= 1) && secondary && secondary.length > 1 && <span>{`${secondaryLabel}: [${secondary}]`}</span>}
     </div>
   )
 }
