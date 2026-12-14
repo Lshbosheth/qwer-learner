@@ -10,6 +10,7 @@
 
 # production
 /build
+/dist-verify
 
 # misc
 .DS_Store

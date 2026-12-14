@@ -4274,6 +4274,23 @@ const indonesianDicts: DictionaryResource[] = [
   },
 ]
 
+// 自定义词库（由 scripts/add-dict.mjs 维护）
+// add-dict:start
+const customDicts: DictionaryResource[] = [
+  {
+    id: 'xiaona-english',
+    name: '小娜英语课',
+    description: '英语课逐日积累的个人词库',
+    category: '个人英语',
+    tags: ['英语课', '打字练习'],
+    url: '/dicts/xiaona_english.json',
+    length: 5,
+    language: 'en',
+    languageCategory: 'en',
+  },
+]
+// add-dict:end
+
 /**
  * Built-in dictionaries in an array.
  * Why arrays? Because it keeps the order across browsers.
@@ -4287,6 +4304,7 @@ export const dictionaryResources: DictionaryResource[] = [
   ...germanExam,
   ...kazakhHapinDicts,
   ...indonesianDicts,
+  ...customDicts,
 
   // {
   //   id: 'zhtest',

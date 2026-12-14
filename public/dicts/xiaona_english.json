@@ -1,0 +1,53 @@
+[
+  {
+    "name": "meeting",
+    "trans": [
+      "n. 会议"
+    ],
+    "usphone": "ˈmiːtɪŋ",
+    "ukphone": "ˈmiːtɪŋ",
+    "example": "Can we move the meeting to Monday?",
+    "exampleTrans": "我们能把会议改到星期一吗？"
+  },
+  {
+    "name": "Monday",
+    "trans": [
+      "n. 星期一"
+    ],
+    "usphone": "ˈmʌndeɪ",
+    "ukphone": "ˈmʌndeɪ",
+    "example": "Can we move the meeting to Monday?",
+    "exampleTrans": "我们能把会议改到星期一吗？"
+  },
+  {
+    "name": "usually",
+    "trans": [
+      "adv. 通常"
+    ],
+    "usphone": "ˈjuːʒuəli",
+    "ukphone": "ˈjuːʒuəli",
+    "example": "After work, I usually read novels or watch TV.",
+    "exampleTrans": "下班后，我通常看小说或看电视。"
+  },
+  {
+    "name": "engineer",
+    "trans": [
+      "n. 工程师"
+    ],
+    "usphone": "ˌendʒɪˈnɪr",
+    "ukphone": "ˌendʒɪˈnɪə(r)",
+    "example": "I am an engineer.",
+    "exampleTrans": "我是一名工程师。"
+  },
+  {
+    "name": "tomorrow",
+    "trans": [
+      "adv. 明天",
+      "n. 明天"
+    ],
+    "usphone": "təˈmɑːroʊ",
+    "ukphone": "təˈmɒrəʊ",
+    "example": "Can we move the meeting to tomorrow?",
+    "exampleTrans": "我们能把会议改到明天吗？"
+  }
+]

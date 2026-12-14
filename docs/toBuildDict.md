@@ -129,4 +129,30 @@
 
 现在你可以提交 PR 了，我们会尽快 review 你的代码，如果一切顺利，你的词典将会在下一个版本中发布。🎉
 
+## 2. 一键导入（推荐给 Agent / 批量导入）⚡
+
+不想手动改 JSON 和 `dictionary.ts` 时，可以直接用 `scripts/add-dict.mjs`。它会完成词条校验、去重、写入 `public/dicts/<id>.json`，并在 `src/resources/dictionary.ts` 的 `customDicts` 区域注册（重复执行同一 `id` 会更新）：
+
+```sh
+# 准备 words.json（词条数组，或带 id/name/description/category/words 的对象）
+node scripts/add-dict.mjs words.json \
+  --id my_words \
+  --name "我的词库" \
+  --description "词库描述" \
+  --category "自定义" \
+  --tags "自定义,英语" \
+  --language en \
+  --language-category en
+```
+
+默认词表文件名用 `--id`，需要不同文件名时加 `--slug <文件名>`（不含 `.json`），`url` 会跟着写成 `/dicts/<文件名>.json`。
+
+常用选项：
+
+- `--phonetic`：给缺少音标的词条自动查询有道音标（较慢）
+- `--dry-run`：只校验并预览，不写文件
+- `--force`：覆盖不是由该脚本登记的同名词库文件
+
+输入文件支持字段：`name`（必填）、`trans`（必填，字符串数组或单个字符串），可选 `usphone`、`ukphone`、`notation`、`speakAs`、`example`、`exampleTrans`。写完后运行 `node scripts/ai-daily.mjs validate`（校验 AI 词表）和 `yarn build` 确认无回归即可提交 PR。
+
 ## 别忘了，在任何步骤遇到困难时，你都可以转向 qwer learner 社区寻求帮助。我们是一个非常友好的社区，随时欢迎你的加入！🤝
