@@ -98,5 +98,25 @@
     "ukphone": "wɒtʃt",
     "example": "Last night, I watched TV.",
     "exampleTrans": "昨晚，我看了电视。"
+  },
+  {
+    "name": "don't",
+    "trans": [
+      "do not 的缩写：不；与 I / you / we / they 连用构成否定句"
+    ],
+    "usphone": "doʊnt",
+    "ukphone": "dəʊnt",
+    "example": "We don't watch TV.",
+    "exampleTrans": "我们不看电视。"
+  },
+  {
+    "name": "doesn't",
+    "trans": [
+      "does not 的缩写：不；与 he / she / it 连用构成否定句，后面的动词用原形"
+    ],
+    "usphone": "ˈdʌznt",
+    "ukphone": "ˈdʌznt",
+    "example": "She doesn't read novels.",
+    "exampleTrans": "她不读小说。"
   }
 ]
