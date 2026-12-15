@@ -1,0 +1,102 @@
+[
+  {
+    "name": "do",
+    "trans": [
+      "助动词：与 I / you / we / they 连用构成疑问句"
+    ],
+    "usphone": "duː",
+    "ukphone": "duː",
+    "example": "Do they watch TV?",
+    "exampleTrans": "他们看电视吗？"
+  },
+  {
+    "name": "does",
+    "trans": [
+      "助动词：与 he / she / it 连用构成疑问句，后面的动词用原形"
+    ],
+    "usphone": "dʌz",
+    "ukphone": "dʌz",
+    "example": "Does he work in IT?",
+    "exampleTrans": "他从事 IT 工作吗？"
+  },
+  {
+    "name": "usually",
+    "trans": [
+      "通常；经常"
+    ],
+    "usphone": "ˈjuːʒuəli",
+    "ukphone": "ˈjuːʒuəli",
+    "example": "After work, I usually read novels or watch TV.",
+    "exampleTrans": "下班后，我通常读小说或看电视。"
+  },
+  {
+    "name": "novel",
+    "trans": [
+      "小说"
+    ],
+    "usphone": "ˈnɑːvl",
+    "ukphone": "ˈnɒvl",
+    "example": "I usually read novels after work.",
+    "exampleTrans": "我下班后通常读小说。"
+  },
+  {
+    "name": "watch",
+    "trans": [
+      "观看；看"
+    ],
+    "usphone": "wɑːtʃ",
+    "ukphone": "wɒtʃ",
+    "example": "Does she watch TV?",
+    "exampleTrans": "她看电视吗？"
+  },
+  {
+    "name": "work",
+    "trans": [
+      "工作；从事工作"
+    ],
+    "usphone": "wɜːrk",
+    "ukphone": "wɜːk",
+    "example": "I work in IT.",
+    "exampleTrans": "我从事 IT 工作。"
+  },
+  {
+    "name": "after work",
+    "trans": [
+      "下班后"
+    ],
+    "usphone": "ˈæftər wɜːrk",
+    "ukphone": "ˈɑːftə wɜːk",
+    "example": "What do you do after work?",
+    "exampleTrans": "你下班后做什么？"
+  },
+  {
+    "name": "yesterday",
+    "trans": [
+      "昨天"
+    ],
+    "usphone": "ˈjestərdeɪ",
+    "ukphone": "ˈjestədeɪ",
+    "example": "Yesterday, I slept and watched TV.",
+    "exampleTrans": "昨天，我睡觉了，还看了电视。"
+  },
+  {
+    "name": "slept",
+    "trans": [
+      "sleep 的过去式：睡了"
+    ],
+    "usphone": "slept",
+    "ukphone": "slept",
+    "example": "Yesterday, I slept.",
+    "exampleTrans": "昨天，我睡觉了。"
+  },
+  {
+    "name": "watched",
+    "trans": [
+      "watch 的过去式：看了"
+    ],
+    "usphone": "wɑːtʃt",
+    "ukphone": "wɒtʃt",
+    "example": "Last night, I watched TV.",
+    "exampleTrans": "昨晚，我看了电视。"
+  }
+]

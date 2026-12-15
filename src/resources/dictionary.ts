@@ -3914,6 +3914,18 @@ const programming: DictionaryResource[] = [
     language: 'en',
     languageCategory: 'ai',
   },
+  {
+    id: 'ai-daily-2026-12',
+    name: '每日词汇',
+    description: 'AI/Agent/RAG 等高频专业英语，2026年12月（每日 15 词，共 10 词）',
+    category: 'AI 每日词汇',
+    tags: ['每日词汇'],
+    chapterLabels: ['2026-12-15'],
+    url: '/dicts/ai_daily_2026-12.json',
+    length: 10,
+    language: 'en',
+    languageCategory: 'ai',
+  },
 
   {
     id: 'go_keyword',
