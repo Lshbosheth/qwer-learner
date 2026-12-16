@@ -159,5 +159,65 @@
     "ukphone": "ˈdʌznt",
     "example": "She doesn't read novels.",
     "exampleTrans": "她不读小说。"
+  },
+  {
+    "name": "what",
+    "trans": [
+      "什么；问做什么、什么东西，注意拼写带 h：W-h-a-t"
+    ],
+    "usphone": "wʌt",
+    "ukphone": "wɒt",
+    "example": "What do they do after work?",
+    "exampleTrans": "他们下班后做什么？"
+  },
+  {
+    "name": "where",
+    "trans": [
+      "在哪里；问地点"
+    ],
+    "usphone": "wer",
+    "ukphone": "weə",
+    "example": "Where does he work?",
+    "exampleTrans": "他在哪里工作？"
+  },
+  {
+    "name": "live",
+    "trans": [
+      "居住；住"
+    ],
+    "usphone": "lɪv",
+    "ukphone": "lɪv",
+    "example": "Where do you live?",
+    "exampleTrans": "你住在哪里？"
+  },
+  {
+    "name": "thanks",
+    "trans": [
+      "谢谢（正式写法 t-h-a-n-k-s）"
+    ],
+    "usphone": "θæŋks",
+    "ukphone": "θæŋks",
+    "example": "Thanks for your help.",
+    "exampleTrans": "谢谢你的帮助。"
+  },
+  {
+    "name": "thx",
+    "trans": [
+      "thanks 的聊天缩写；不要写成 ths"
+    ],
+    "usphone": "",
+    "ukphone": "",
+    "example": "Thx!",
+    "exampleTrans": "谢啦！"
+  },
+  {
+    "name": "sorry",
+    "trans": [
+      "对不起；聊天缩写 sry"
+    ],
+    "usphone": "ˈsɑːri",
+    "ukphone": "ˈsɒri",
+    "example": "Sorry, I am late.",
+    "exampleTrans": "对不起，我迟到了。"
   }
 ]

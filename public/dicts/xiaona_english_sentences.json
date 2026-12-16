@@ -88,5 +88,41 @@
     "trans": [
       "她不读小说。"
     ]
+  },
+  {
+    "name": "What do they do after work?",
+    "trans": [
+      "他们下班后做什么？"
+    ]
+  },
+  {
+    "name": "Where does he work?",
+    "trans": [
+      "他在哪里工作？"
+    ]
+  },
+  {
+    "name": "Where do you live?",
+    "trans": [
+      "你住在哪里？"
+    ]
+  },
+  {
+    "name": "Thanks for your help.",
+    "trans": [
+      "谢谢你的帮助。"
+    ]
+  },
+  {
+    "name": "Thx!",
+    "trans": [
+      "谢啦！"
+    ]
+  },
+  {
+    "name": "Sorry, I am late.",
+    "trans": [
+      "对不起，我迟到了。"
+    ]
   }
 ]
