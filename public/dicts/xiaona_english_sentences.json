@@ -22,5 +22,71 @@
     "trans": [
       "我们能把会议改到明天吗？"
     ]
+  },
+  {
+    "name": "Do they watch TV?",
+    "trans": [
+      "他们看电视吗？"
+    ]
+  },
+  {
+    "name": "Does he work in IT?",
+    "trans": [
+      "他从事 IT 工作吗？"
+    ]
+  },
+  {
+    "name": "I usually read novels after work.",
+    "trans": [
+      "我下班后通常读小说。"
+    ]
+  },
+  {
+    "name": "Does she watch TV?",
+    "trans": [
+      "她看电视吗？"
+    ]
+  },
+  {
+    "name": "I work in IT.",
+    "trans": [
+      "我从事 IT 工作。"
+    ]
+  },
+  {
+    "name": "What do you do after work?",
+    "trans": [
+      "你下班后做什么？"
+    ]
+  },
+  {
+    "name": "Yesterday, I slept and watched TV.",
+    "trans": [
+      "昨天，我睡觉了，还看了电视。"
+    ]
+  },
+  {
+    "name": "Yesterday, I slept.",
+    "trans": [
+      "昨天，我睡觉了。"
+    ]
+  },
+  {
+    "name": "Last night, I watched TV.",
+    "trans": [
+      "昨晚，我看了电视。"
+    ]
+  },
+  {
+    "name": "We don't watch TV.",
+    "trans": [
+      "我们不看电视。"
+    ]
+  },
+  {
+    "name": "She doesn't read novels.",
+    "trans": [
+      "她不读小说。"
+    ]
   }
 ]

@@ -1,6 +1,4 @@
 import { GalleryContext } from '.'
-import codeFlag from '@/assets/flags/code.png'
-import enFlag from '@/assets/flags/en.png'
 import type { LanguageCategoryType } from '@/typings'
 import { RadioGroup } from '@headlessui/react'
 import { useCallback, useContext } from 'react'
@@ -12,12 +10,12 @@ export type LanguageTabOption = {
   emoji?: string
 }
 
-const options: LanguageTabOption[] = [
-  { id: 'en', name: '英语', flag: enFlag },
-  { id: 'code', name: 'Code', flag: codeFlag },
+export const options: LanguageTabOption[] = [
   { id: 'ai', name: 'AI', emoji: '🤖' },
-  { id: 'sentence', name: '句子', emoji: '💬' },
+  { id: 'sentence', name: '小娜英语课', emoji: '📖' },
 ]
+
+export const visibleTabIds: LanguageCategoryType[] = options.map((option) => option.id)
 
 export function LanguageTabSwitcher() {
   // eslint-disable-next-line @typescript-eslint/no-non-null-assertion

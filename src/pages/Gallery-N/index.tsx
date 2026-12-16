@@ -1,6 +1,6 @@
 import AICourse from './AICourse'
 import DictionaryGroup from './CategoryDicts'
-import { LanguageTabSwitcher } from './LanguageTabSwitcher'
+import { LanguageTabSwitcher, visibleTabIds } from './LanguageTabSwitcher'
 import Layout from '@/components/Layout'
 import { dictionaries } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
@@ -20,7 +20,7 @@ export type GalleryState = {
 }
 
 const initialGalleryState: GalleryState = {
-  currentLanguageTab: 'en',
+  currentLanguageTab: 'sentence',
 }
 
 export const GalleryContext = createContext<{
@@ -52,7 +52,7 @@ export default function GalleryPage() {
   useHotkeys('enter,esc', onBack, { preventDefault: true })
 
   useEffect(() => {
-    if (currentDictInfo) {
+    if (currentDictInfo && visibleTabIds.includes(currentDictInfo.languageCategory)) {
       setGalleryState((state) => {
         state.currentLanguageTab = currentDictInfo.languageCategory
       })
