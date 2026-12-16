@@ -124,5 +124,29 @@
     "trans": [
       "对不起，我迟到了。"
     ]
+  },
+  {
+    "name": "When do you go to work?",
+    "trans": [
+      "你什么时候去上班？"
+    ]
+  },
+  {
+    "name": "What time do you usually get up?",
+    "trans": [
+      "你通常几点起床？"
+    ]
+  },
+  {
+    "name": "I usually get up at 7:40 a.m.",
+    "trans": [
+      "我通常早上 7:40 起床。"
+    ]
+  },
+  {
+    "name": "What time does the meeting start?",
+    "trans": [
+      "会议几点开始？"
+    ]
   }
 ]

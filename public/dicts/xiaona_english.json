@@ -219,5 +219,45 @@
     "ukphone": "ˈsɒri",
     "example": "Sorry, I am late.",
     "exampleTrans": "对不起，我迟到了。"
+  },
+  {
+    "name": "when",
+    "trans": [
+      "什么时候；问时间范围较宽泛"
+    ],
+    "usphone": "wen",
+    "ukphone": "wen",
+    "example": "When do you go to work?",
+    "exampleTrans": "你什么时候去上班？"
+  },
+  {
+    "name": "what time",
+    "trans": [
+      "几点；专门问具体钟点"
+    ],
+    "usphone": "wʌt taɪm",
+    "ukphone": "wɒt taɪm",
+    "example": "What time do you usually get up?",
+    "exampleTrans": "你通常几点起床？"
+  },
+  {
+    "name": "get up",
+    "trans": [
+      "起床"
+    ],
+    "usphone": "ɡet ʌp",
+    "ukphone": "ɡet ʌp",
+    "example": "I usually get up at 7:40 a.m.",
+    "exampleTrans": "我通常早上 7:40 起床。"
+  },
+  {
+    "name": "start",
+    "trans": [
+      "开始；does 后用原形 start，不用 starts"
+    ],
+    "usphone": "stɑːrt",
+    "ukphone": "stɑːt",
+    "example": "What time does the meeting start?",
+    "exampleTrans": "会议几点开始？"
   }
 ]
