@@ -148,5 +148,23 @@
     "trans": [
       "会议几点开始？"
     ]
+  },
+  {
+    "name": "Why do you read novels?",
+    "trans": [
+      "你为什么读小说？"
+    ]
+  },
+  {
+    "name": "Because I like stories.",
+    "trans": [
+      "因为我喜欢故事。"
+    ]
+  },
+  {
+    "name": "Why does she watch TV?",
+    "trans": [
+      "她为什么看电视？"
+    ]
   }
 ]

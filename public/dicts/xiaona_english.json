@@ -259,5 +259,45 @@
     "ukphone": "stɑːt",
     "example": "What time does the meeting start?",
     "exampleTrans": "会议几点开始？"
+  },
+  {
+    "name": "why",
+    "trans": [
+      "为什么；Why + do/does + 主语 + 动词原形"
+    ],
+    "usphone": "waɪ",
+    "ukphone": "waɪ",
+    "example": "Why do you read novels?",
+    "exampleTrans": "你为什么读小说？"
+  },
+  {
+    "name": "because",
+    "trans": [
+      "因为；回答 Why 提问的原因"
+    ],
+    "usphone": "bɪˈkʌz",
+    "ukphone": "bɪˈkɒz",
+    "example": "Because I like stories.",
+    "exampleTrans": "因为我喜欢故事。"
+  },
+  {
+    "name": "like",
+    "trans": [
+      "喜欢"
+    ],
+    "usphone": "laɪk",
+    "ukphone": "laɪk",
+    "example": "I like stories.",
+    "exampleTrans": "我喜欢故事。"
+  },
+  {
+    "name": "story",
+    "trans": [
+      "故事；复数 stories"
+    ],
+    "usphone": "ˈstɔːri",
+    "ukphone": "ˈstɔːri",
+    "example": "I like stories.",
+    "exampleTrans": "我喜欢故事。"
   }
 ]
