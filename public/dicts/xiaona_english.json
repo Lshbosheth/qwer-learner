@@ -299,5 +299,135 @@
     "ukphone": "ˈstɔːri",
     "example": "I like stories.",
     "exampleTrans": "我喜欢故事。"
+  },
+  {
+    "name": "how",
+    "trans": [
+      "怎么；怎样"
+    ],
+    "usphone": "haʊ",
+    "ukphone": "haʊ",
+    "example": "How do you go to work?",
+    "exampleTrans": "你怎么去上班？"
+  },
+  {
+    "name": "who",
+    "trans": [
+      "谁"
+    ],
+    "usphone": "huː",
+    "ukphone": "huː",
+    "example": "Who reads novels?",
+    "exampleTrans": "谁读小说？"
+  },
+  {
+    "name": "how many",
+    "trans": [
+      "多少；问可数数量"
+    ],
+    "usphone": "haʊ ˈmeni",
+    "ukphone": "haʊ ˈmeni",
+    "example": "How many novels do you read?",
+    "exampleTrans": "你读多少本小说？"
+  },
+  {
+    "name": "how much",
+    "trans": [
+      "多少；问价格或不可数数量"
+    ],
+    "usphone": "haʊ mʌtʃ",
+    "ukphone": "haʊ mʌtʃ",
+    "example": "How much is it?",
+    "exampleTrans": "这个多少钱？"
+  },
+  {
+    "name": "want",
+    "trans": [
+      "想要"
+    ],
+    "usphone": "wɑːnt",
+    "ukphone": "wɒnt",
+    "example": "I want six novels.",
+    "exampleTrans": "我想要六本小说。"
+  },
+  {
+    "name": "fine",
+    "trans": [
+      "挺好的"
+    ],
+    "usphone": "faɪn",
+    "ukphone": "faɪn",
+    "example": "I'm fine, thank you.",
+    "exampleTrans": "我挺好的，谢谢。"
+  },
+  {
+    "name": "tired",
+    "trans": [
+      "累的"
+    ],
+    "usphone": "ˈtaɪərd",
+    "ukphone": "ˈtaɪəd",
+    "example": "She is sometimes tired.",
+    "exampleTrans": "她有时累。"
+  },
+  {
+    "name": "always",
+    "trans": [
+      "总是"
+    ],
+    "usphone": "ˈɔːlweɪz",
+    "ukphone": "ˈɔːlweɪz",
+    "example": "She is always fine.",
+    "exampleTrans": "她总是挺好的。"
+  },
+  {
+    "name": "often",
+    "trans": [
+      "经常"
+    ],
+    "usphone": "ˈɔːfn",
+    "ukphone": "ˈɒfn",
+    "example": "I often read novels.",
+    "exampleTrans": "我经常读小说。"
+  },
+  {
+    "name": "sometimes",
+    "trans": [
+      "有时"
+    ],
+    "usphone": "ˈsʌmtaɪmz",
+    "ukphone": "ˈsʌmtaɪmz",
+    "example": "She sometimes watches TV.",
+    "exampleTrans": "她有时看电视。"
+  },
+  {
+    "name": "never",
+    "trans": [
+      "从不"
+    ],
+    "usphone": "ˈnevər",
+    "ukphone": "ˈnevə",
+    "example": "She never reads novels.",
+    "exampleTrans": "她从不读小说。"
+  },
+  {
+    "name": "how often",
+    "trans": [
+      "多久一次"
+    ],
+    "usphone": "haʊ ˈɔːfn",
+    "ukphone": "haʊ ˈɒfn",
+    "example": "How often does she watch TV?",
+    "exampleTrans": "她多久看一次电视？"
+  },
+  {
+    "name": "every day",
+    "trans": [
+      "每天；通常放在句末"
+    ],
+    "usphone": "ˈevri deɪ",
+    "ukphone": "ˈevri deɪ",
+    "example": "I read novels every day.",
+    "exampleTrans": "我每天读小说。"
   }
 ]

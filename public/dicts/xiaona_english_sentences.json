@@ -166,5 +166,125 @@
     "trans": [
       "她为什么看电视？"
     ]
+  },
+  {
+    "name": "How do you go to work?",
+    "trans": [
+      "你怎么去上班？"
+    ]
+  },
+  {
+    "name": "I go to work by bike.",
+    "trans": [
+      "我骑车去上班。"
+    ]
+  },
+  {
+    "name": "How does she go to work?",
+    "trans": [
+      "她怎么去上班？"
+    ]
+  },
+  {
+    "name": "She goes to work by bus.",
+    "trans": [
+      "她坐公交去上班。"
+    ]
+  },
+  {
+    "name": "How are you?",
+    "trans": [
+      "你怎么样？"
+    ]
+  },
+  {
+    "name": "I'm fine, thank you. And you?",
+    "trans": [
+      "我挺好的，谢谢。你呢？"
+    ]
+  },
+  {
+    "name": "How many novels do you read?",
+    "trans": [
+      "你读多少本小说？"
+    ]
+  },
+  {
+    "name": "I want six novels.",
+    "trans": [
+      "我想要六本小说。"
+    ]
+  },
+  {
+    "name": "How much is it?",
+    "trans": [
+      "这个多少钱？"
+    ]
+  },
+  {
+    "name": "It is ten yuan.",
+    "trans": [
+      "它十元。"
+    ]
+  },
+  {
+    "name": "Who reads novels?",
+    "trans": [
+      "谁读小说？"
+    ]
+  },
+  {
+    "name": "She reads novels.",
+    "trans": [
+      "她读小说。"
+    ]
+  },
+  {
+    "name": "I often read novels.",
+    "trans": [
+      "我经常读小说。"
+    ]
+  },
+  {
+    "name": "She sometimes watches TV.",
+    "trans": [
+      "她有时看电视。"
+    ]
+  },
+  {
+    "name": "She is often tired.",
+    "trans": [
+      "她经常累。"
+    ]
+  },
+  {
+    "name": "How often does she watch TV?",
+    "trans": [
+      "她多久看一次电视？"
+    ]
+  },
+  {
+    "name": "I read novels every day.",
+    "trans": [
+      "我每天读小说。"
+    ]
+  },
+  {
+    "name": "She usually goes to work by bus.",
+    "trans": [
+      "她通常坐公交去上班。"
+    ]
+  },
+  {
+    "name": "Because she likes stories.",
+    "trans": [
+      "因为她喜欢故事。"
+    ]
+  },
+  {
+    "name": "She is always fine, but she is sometimes tired.",
+    "trans": [
+      "她总是挺好的，但她有时累。"
+    ]
   }
 ]
