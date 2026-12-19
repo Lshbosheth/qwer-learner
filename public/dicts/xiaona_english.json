@@ -429,5 +429,185 @@
     "ukphone": "ˈevri deɪ",
     "example": "I read novels every day.",
     "exampleTrans": "我每天读小说。"
+  },
+  {
+    "name": "which",
+    "trans": [
+      "哪一个"
+    ],
+    "usphone": "wɪtʃ",
+    "ukphone": "wɪtʃ",
+    "example": "Which novel do you want?",
+    "exampleTrans": "你想要哪本小说？"
+  },
+  {
+    "name": "which one",
+    "trans": [
+      "哪一个"
+    ],
+    "usphone": "wɪtʃ wʌn",
+    "ukphone": "wɪtʃ wʌn",
+    "example": "Which one does she want?",
+    "exampleTrans": "她想要哪一个？"
+  },
+  {
+    "name": "this one",
+    "trans": [
+      "这个"
+    ],
+    "usphone": "ðɪs wʌn",
+    "ukphone": "ðɪs wʌn",
+    "example": "I want this one.",
+    "exampleTrans": "我想要这个。"
+  },
+  {
+    "name": "that one",
+    "trans": [
+      "那个"
+    ],
+    "usphone": "ðæt wʌn",
+    "ukphone": "ðæt wʌn",
+    "example": "She wants that one.",
+    "exampleTrans": "她想要那个。"
+  },
+  {
+    "name": "bus",
+    "trans": [
+      "公交车"
+    ],
+    "usphone": "bʌs",
+    "ukphone": "bʌs",
+    "example": "She takes the No.6 bus to work.",
+    "exampleTrans": "她坐 6 路公交去上班。"
+  },
+  {
+    "name": "take",
+    "trans": [
+      "乘坐；拿"
+    ],
+    "usphone": "teɪk",
+    "ukphone": "teɪk",
+    "example": "Which bus does she usually take to work?",
+    "exampleTrans": "她通常坐哪路公交去上班？"
+  },
+  {
+    "name": "or",
+    "trans": [
+      "或者；还是"
+    ],
+    "usphone": "ɔːr",
+    "ukphone": "ɔː",
+    "example": "Which does she like, novels or TV?",
+    "exampleTrans": "她喜欢哪个，小说还是电视？"
+  },
+  {
+    "name": "go to bed",
+    "trans": [
+      "上床睡觉"
+    ],
+    "usphone": "ɡoʊ tuː bed",
+    "ukphone": "ɡəʊ tuː bed",
+    "example": "I usually go to bed at 11:30 p.m.",
+    "exampleTrans": "我通常晚上 11:30 上床睡觉。"
+  },
+  {
+    "name": "can",
+    "trans": [
+      "能；会"
+    ],
+    "usphone": "kæn",
+    "ukphone": "kæn",
+    "example": "She can watch TV.",
+    "exampleTrans": "她会看电视。"
+  },
+  {
+    "name": "can't",
+    "trans": [
+      "不能；不会"
+    ],
+    "usphone": "kænt",
+    "ukphone": "kɑːnt",
+    "example": "She can't find this feature.",
+    "exampleTrans": "她找不到这个功能。"
+  },
+  {
+    "name": "use",
+    "trans": [
+      "使用"
+    ],
+    "usphone": "juːz",
+    "ukphone": "juːz",
+    "example": "I can use this app.",
+    "exampleTrans": "我会用这个 App。"
+  },
+  {
+    "name": "help",
+    "trans": [
+      "帮助"
+    ],
+    "usphone": "help",
+    "ukphone": "help",
+    "example": "Can you help me?",
+    "exampleTrans": "你能帮我吗？"
+  },
+  {
+    "name": "open",
+    "trans": [
+      "打开"
+    ],
+    "usphone": "ˈoʊpən",
+    "ukphone": "ˈəʊpən",
+    "example": "She usually opens this app after work.",
+    "exampleTrans": "她通常下班后打开这个 App。"
+  },
+  {
+    "name": "find",
+    "trans": [
+      "找到"
+    ],
+    "usphone": "faɪnd",
+    "ukphone": "faɪnd",
+    "example": "I can't find this feature.",
+    "exampleTrans": "我找不到这个功能。"
+  },
+  {
+    "name": "feature",
+    "trans": [
+      "功能"
+    ],
+    "usphone": "ˈfiːtʃər",
+    "ukphone": "ˈfiːtʃə",
+    "example": "How can I use this feature?",
+    "exampleTrans": "我怎么用这个功能？"
+  },
+  {
+    "name": "app",
+    "trans": [
+      "应用"
+    ],
+    "usphone": "æp",
+    "ukphone": "æp",
+    "example": "Can she use this app?",
+    "exampleTrans": "她会用这个 App 吗？"
+  },
+  {
+    "name": "first",
+    "trans": [
+      "先；首先"
+    ],
+    "usphone": "fɜːrst",
+    "ukphone": "fɜːst",
+    "example": "You can open the app first.",
+    "exampleTrans": "你可以先打开这个 App。"
+  },
+  {
+    "name": "me",
+    "trans": [
+      "我（宾格）"
+    ],
+    "usphone": "miː",
+    "ukphone": "miː",
+    "example": "Can you help me?",
+    "exampleTrans": "你能帮我吗？"
   }
 ]

@@ -286,5 +286,131 @@
     "trans": [
       "她总是挺好的，但她有时累。"
     ]
+  },
+  {
+    "name": "Which novel do you want?",
+    "trans": [
+      "你想要哪本小说？"
+    ]
+  },
+  {
+    "name": "I want this one.",
+    "trans": [
+      "我想要这个。"
+    ]
+  },
+  {
+    "name": "Which bus does she usually take to work?",
+    "trans": [
+      "她通常坐哪路公交去上班？"
+    ]
+  },
+  {
+    "name": "She usually takes the No.6 bus to work.",
+    "trans": [
+      "她通常坐 6 路公交去上班。"
+    ]
+  },
+  {
+    "name": "She sometimes takes the No.10 bus to work.",
+    "trans": [
+      "她有时坐 10 路公交去上班。"
+    ]
+  },
+  {
+    "name": "Which one does she want?",
+    "trans": [
+      "她想要哪一个？"
+    ]
+  },
+  {
+    "name": "She wants that one.",
+    "trans": [
+      "她想要那个。"
+    ]
+  },
+  {
+    "name": "Which does she like, novels or TV?",
+    "trans": [
+      "她喜欢哪个，小说还是电视？"
+    ]
+  },
+  {
+    "name": "I usually go to bed at 11:30 p.m.",
+    "trans": [
+      "我通常晚上 11:30 上床睡觉。"
+    ]
+  },
+  {
+    "name": "She can watch TV.",
+    "trans": [
+      "她会看电视。"
+    ]
+  },
+  {
+    "name": "I can't use this app.",
+    "trans": [
+      "我不会用这个 App。"
+    ]
+  },
+  {
+    "name": "Can you help me?",
+    "trans": [
+      "你能帮我吗？"
+    ]
+  },
+  {
+    "name": "Can she use this app?",
+    "trans": [
+      "她会用这个 App 吗？"
+    ]
+  },
+  {
+    "name": "No, she can't.",
+    "trans": [
+      "不，她不会。"
+    ]
+  },
+  {
+    "name": "How can I use this feature?",
+    "trans": [
+      "我怎么用这个功能？"
+    ]
+  },
+  {
+    "name": "She can't find this feature.",
+    "trans": [
+      "她找不到这个功能。"
+    ]
+  },
+  {
+    "name": "I can use this app.",
+    "trans": [
+      "我会用这个 App。"
+    ]
+  },
+  {
+    "name": "I want this feature.",
+    "trans": [
+      "我想要这个功能。"
+    ]
+  },
+  {
+    "name": "Can she take the No.6 bus to work?",
+    "trans": [
+      "她能坐 6 路公交去上班吗？"
+    ]
+  },
+  {
+    "name": "She usually opens this app after work.",
+    "trans": [
+      "她通常下班后打开这个 App。"
+    ]
+  },
+  {
+    "name": "Because I like this feature and I'm tired.",
+    "trans": [
+      "因为我喜欢这个功能，而且我累了。"
+    ]
   }
 ]
