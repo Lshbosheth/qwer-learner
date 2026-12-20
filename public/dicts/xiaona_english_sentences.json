@@ -412,5 +412,125 @@
     "trans": [
       "因为我喜欢这个功能，而且我累了。"
     ]
+  },
+  {
+    "name": "I want to use this feature.",
+    "trans": [
+      "我想用这个功能。"
+    ]
+  },
+  {
+    "name": "She wants to watch TV.",
+    "trans": [
+      "她想看电视。"
+    ]
+  },
+  {
+    "name": "I need to go to work.",
+    "trans": [
+      "我需要去上班。"
+    ]
+  },
+  {
+    "name": "She needs to take the No.6 bus to work.",
+    "trans": [
+      "她需要坐6路公交去上班。"
+    ]
+  },
+  {
+    "name": "She doesn't want to take the No.10 bus.",
+    "trans": [
+      "她不想坐10路公交。"
+    ]
+  },
+  {
+    "name": "Does she want to watch TV?",
+    "trans": [
+      "她想看电视吗？"
+    ]
+  },
+  {
+    "name": "I don't want to watch TV.",
+    "trans": [
+      "我不想看电视。"
+    ]
+  },
+  {
+    "name": "I need to use this feature.",
+    "trans": [
+      "我需要用这个功能。"
+    ]
+  },
+  {
+    "name": "Which feature does she want to use?",
+    "trans": [
+      "她想用哪一个功能？"
+    ]
+  },
+  {
+    "name": "They need to go to work.",
+    "trans": [
+      "他们需要去上班。"
+    ]
+  },
+  {
+    "name": "There is a novel on the desk.",
+    "trans": [
+      "桌上有一本小说。"
+    ]
+  },
+  {
+    "name": "There are six novels on the desk.",
+    "trans": [
+      "桌上有六本小说。"
+    ]
+  },
+  {
+    "name": "Is there a novel on the desk?",
+    "trans": [
+      "桌上有一本小说吗？"
+    ]
+  },
+  {
+    "name": "How many novels are there on the desk?",
+    "trans": [
+      "桌上有多少本小说？"
+    ]
+  },
+  {
+    "name": "There isn't a novel on the desk.",
+    "trans": [
+      "桌上没有小说。"
+    ]
+  },
+  {
+    "name": "There are six novels on their desk.",
+    "trans": [
+      "他们桌上有六本小说。"
+    ]
+  },
+  {
+    "name": "Today, I want to eat delicious food.",
+    "trans": [
+      "今天我想吃好吃的食物。"
+    ]
+  },
+  {
+    "name": "Because I'm hungry.",
+    "trans": [
+      "因为我饿了。"
+    ]
+  },
+  {
+    "name": "She wants to go to bed.",
+    "trans": [
+      "她想上床睡觉。"
+    ]
+  },
+  {
+    "name": "I work in IT. I am an engineer. After work, I usually read novels or watch TV.",
+    "trans": [
+      "我从事IT工作。我是一名工程师。下班后，我通常读小说或看电视。"
+    ]
   }
 ]

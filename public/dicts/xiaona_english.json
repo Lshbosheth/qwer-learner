@@ -609,5 +609,175 @@
     "ukphone": "miː",
     "example": "Can you help me?",
     "exampleTrans": "你能帮我吗？"
+  },
+  {
+    "name": "want to",
+    "trans": [
+      "想做"
+    ],
+    "usphone": "wɑːnt tuː",
+    "ukphone": "wɒnt tuː",
+    "example": "I want to read novels.",
+    "exampleTrans": "我想读小说。"
+  },
+  {
+    "name": "need",
+    "trans": [
+      "需要"
+    ],
+    "usphone": "niːd",
+    "ukphone": "niːd",
+    "example": "I need to go to work.",
+    "exampleTrans": "我需要去上班。"
+  },
+  {
+    "name": "need to",
+    "trans": [
+      "需要做"
+    ],
+    "usphone": "niːd tuː",
+    "ukphone": "niːd tuː",
+    "example": "She needs to take the No.6 bus to work.",
+    "exampleTrans": "她需要坐6路公交去上班。"
+  },
+  {
+    "name": "don't want to",
+    "trans": [
+      "不想做"
+    ],
+    "usphone": "doʊnt wɑːnt tuː",
+    "ukphone": "dəʊnt wɒnt tuː",
+    "example": "I don't want to watch TV.",
+    "exampleTrans": "我不想看电视。"
+  },
+  {
+    "name": "don't need to",
+    "trans": [
+      "不需要做"
+    ],
+    "usphone": "doʊnt niːd tuː",
+    "ukphone": "dəʊnt niːd tuː",
+    "example": "He doesn't need to take the bus.",
+    "exampleTrans": "他不需要坐公交。"
+  },
+  {
+    "name": "there is",
+    "trans": [
+      "有（一个）"
+    ],
+    "usphone": "ðer ɪz",
+    "ukphone": "ðeər ɪz",
+    "example": "There is a novel on the desk.",
+    "exampleTrans": "桌上有一本小说。"
+  },
+  {
+    "name": "there are",
+    "trans": [
+      "有（多个）"
+    ],
+    "usphone": "ðer ɑːr",
+    "ukphone": "ðeər ɑː",
+    "example": "There are six novels on the desk.",
+    "exampleTrans": "桌上有六本小说。"
+  },
+  {
+    "name": "desk",
+    "trans": [
+      "桌子"
+    ],
+    "usphone": "desk",
+    "ukphone": "desk",
+    "example": "There are six novels on my desk.",
+    "exampleTrans": "我桌上有六本小说。"
+  },
+  {
+    "name": "on",
+    "trans": [
+      "在……上面"
+    ],
+    "usphone": "ɑːn",
+    "ukphone": "ɒn",
+    "example": "There is a novel on the desk.",
+    "exampleTrans": "桌上有一本小说。"
+  },
+  {
+    "name": "my",
+    "trans": [
+      "我的"
+    ],
+    "usphone": "maɪ",
+    "ukphone": "maɪ",
+    "example": "There are six novels on my desk.",
+    "exampleTrans": "我桌上有六本小说。"
+  },
+  {
+    "name": "her",
+    "trans": [
+      "她的"
+    ],
+    "usphone": "hɜːr",
+    "ukphone": "hɜː",
+    "example": "There are six novels on her desk.",
+    "exampleTrans": "她桌上有六本小说。"
+  },
+  {
+    "name": "their",
+    "trans": [
+      "他们的"
+    ],
+    "usphone": "ðer",
+    "ukphone": "ðeə",
+    "example": "There are six novels on their desk.",
+    "exampleTrans": "他们桌上有六本小说。"
+  },
+  {
+    "name": "eat",
+    "trans": [
+      "吃"
+    ],
+    "usphone": "iːt",
+    "ukphone": "iːt",
+    "example": "I want to eat delicious food.",
+    "exampleTrans": "我想吃好吃的食物。"
+  },
+  {
+    "name": "delicious",
+    "trans": [
+      "好吃的"
+    ],
+    "usphone": "dɪˈlɪʃəs",
+    "ukphone": "dɪˈlɪʃəs",
+    "example": "I want to eat delicious food.",
+    "exampleTrans": "我想吃好吃的食物。"
+  },
+  {
+    "name": "food",
+    "trans": [
+      "食物"
+    ],
+    "usphone": "fuːd",
+    "ukphone": "fuːd",
+    "example": "I want to eat delicious food.",
+    "exampleTrans": "我想吃好吃的食物。"
+  },
+  {
+    "name": "hungry",
+    "trans": [
+      "饿的"
+    ],
+    "usphone": "ˈhʌŋɡri",
+    "ukphone": "ˈhʌŋɡri",
+    "example": "I'm hungry.",
+    "exampleTrans": "我饿了。"
+  },
+  {
+    "name": "today",
+    "trans": [
+      "今天"
+    ],
+    "usphone": "təˈdeɪ",
+    "ukphone": "təˈdeɪ",
+    "example": "Today, I want to eat delicious food.",
+    "exampleTrans": "今天我想吃好吃的食物。"
   }
 ]
