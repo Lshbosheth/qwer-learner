@@ -532,5 +532,101 @@
     "trans": [
       "我从事IT工作。我是一名工程师。下班后，我通常读小说或看电视。"
     ]
+  },
+  {
+    "name": "The meeting is on Monday at 3 p.m.",
+    "trans": [
+      "会议在周一下午三点。"
+    ]
+  },
+  {
+    "name": "She lives in Zhengzhou.",
+    "trans": [
+      "她住在郑州。"
+    ]
+  },
+  {
+    "name": "She wants to read novels in December.",
+    "trans": [
+      "她想在十二月读小说。"
+    ]
+  },
+  {
+    "name": "Can we move the meeting to 3 p.m. on Friday?",
+    "trans": [
+      "我们能把会议改到周五下午三点吗？"
+    ]
+  },
+  {
+    "name": "The meeting is at 3 p.m. on Friday in Room 201.",
+    "trans": [
+      "会议周五下午三点在201房间。"
+    ]
+  },
+  {
+    "name": "I live in Zhengzhou.",
+    "trans": [
+      "我住在郑州。"
+    ]
+  },
+  {
+    "name": "I need to go to work at 9 a.m. on Monday.",
+    "trans": [
+      "我周一上午九点需要去上班。"
+    ]
+  },
+  {
+    "name": "OK, see you at 3 p.m. on Friday in Room 201.",
+    "trans": [
+      "好的，周五下午三点在201房间见。"
+    ]
+  },
+  {
+    "name": "She has to go to work at 9 a.m. on Monday.",
+    "trans": [
+      "她周一上午九点必须去上班。"
+    ]
+  },
+  {
+    "name": "I don't have to go to work today.",
+    "trans": [
+      "我今天不用去上班。"
+    ]
+  },
+  {
+    "name": "Do you have to go to work tomorrow?",
+    "trans": [
+      "你明天必须去上班吗？"
+    ]
+  },
+  {
+    "name": "Does she have to take the No.6 bus to work?",
+    "trans": [
+      "她必须坐6路公交去上班吗？"
+    ]
+  },
+  {
+    "name": "I have to go to work tomorrow.",
+    "trans": [
+      "我明天必须去上班。"
+    ]
+  },
+  {
+    "name": "She doesn't have to go to work on Friday.",
+    "trans": [
+      "她周五不用去上班。"
+    ]
+  },
+  {
+    "name": "They don't have to go to work tomorrow.",
+    "trans": [
+      "他们明天不用去上班。"
+    ]
+  },
+  {
+    "name": "She wants to read novels, but she has to go to work first.",
+    "trans": [
+      "她想读小说，但她必须先去上班。"
+    ]
   }
 ]

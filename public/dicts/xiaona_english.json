@@ -779,5 +779,85 @@
     "ukphone": "təˈdeɪ",
     "example": "Today, I want to eat delicious food.",
     "exampleTrans": "今天我想吃好吃的食物。"
+  },
+  {
+    "name": "at",
+    "trans": [
+      "在（钟点/小地点）"
+    ],
+    "usphone": "æt",
+    "ukphone": "æt",
+    "example": "The meeting is at 3 p.m.",
+    "exampleTrans": "会议在下午三点。"
+  },
+  {
+    "name": "in",
+    "trans": [
+      "在……里（城市/月份）"
+    ],
+    "usphone": "ɪn",
+    "ukphone": "ɪn",
+    "example": "She lives in Zhengzhou.",
+    "exampleTrans": "她住在郑州。"
+  },
+  {
+    "name": "Friday",
+    "trans": [
+      "周五"
+    ],
+    "usphone": "ˈfraɪdeɪ",
+    "ukphone": "ˈfraɪdeɪ",
+    "example": "The meeting is on Friday.",
+    "exampleTrans": "会议在周五。"
+  },
+  {
+    "name": "December",
+    "trans": [
+      "十二月"
+    ],
+    "usphone": "dɪˈsembər",
+    "ukphone": "dɪˈsembə",
+    "example": "She wants to read novels in December.",
+    "exampleTrans": "她想在十二月读小说。"
+  },
+  {
+    "name": "room",
+    "trans": [
+      "房间"
+    ],
+    "usphone": "ruːm",
+    "ukphone": "ruːm",
+    "example": "The meeting is in Room 201.",
+    "exampleTrans": "会议在201房间。"
+  },
+  {
+    "name": "have to",
+    "trans": [
+      "必须、不得不"
+    ],
+    "usphone": "hæv tuː",
+    "ukphone": "hæv tuː",
+    "example": "I have to go to work tomorrow.",
+    "exampleTrans": "我明天必须去上班。"
+  },
+  {
+    "name": "has to",
+    "trans": [
+      "她/他必须"
+    ],
+    "usphone": "hæz tuː",
+    "ukphone": "hæz tuː",
+    "example": "She has to go to work at 9 a.m. on Monday.",
+    "exampleTrans": "她周一上午九点必须去上班。"
+  },
+  {
+    "name": "don't have to",
+    "trans": [
+      "不用、不必"
+    ],
+    "usphone": "doʊnt hæv tuː",
+    "ukphone": "dəʊnt hæv tuː",
+    "example": "I don't have to go to work today.",
+    "exampleTrans": "我今天不用去上班。"
   }
 ]
