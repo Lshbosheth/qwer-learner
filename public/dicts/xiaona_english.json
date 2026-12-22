@@ -859,5 +859,75 @@
     "ukphone": "dəʊnt hæv tuː",
     "example": "I don't have to go to work today.",
     "exampleTrans": "我今天不用去上班。"
+  },
+  {
+    "name": "going to",
+    "trans": [
+      "打算、计划要做"
+    ],
+    "usphone": "ˈɡoʊɪŋ tuː",
+    "ukphone": "ˈɡəʊɪŋ tuː",
+    "example": "I am going to read novels tonight.",
+    "exampleTrans": "我今晚打算读小说。"
+  },
+  {
+    "name": "tonight",
+    "trans": [
+      "今晚"
+    ],
+    "usphone": "təˈnaɪt",
+    "ukphone": "təˈnaɪt",
+    "example": "I am going to watch TV tonight.",
+    "exampleTrans": "我今晚打算看电视。"
+  },
+  {
+    "name": "not going to",
+    "trans": [
+      "不打算"
+    ],
+    "usphone": "nɑːt ˈɡoʊɪŋ tuː",
+    "ukphone": "nɒt ˈɡəʊɪŋ tuː",
+    "example": "I am not going to watch TV tonight.",
+    "exampleTrans": "我今晚不打算看电视。"
+  },
+  {
+    "name": "went",
+    "trans": [
+      "去了（go 的过去式）"
+    ],
+    "usphone": "went",
+    "ukphone": "went",
+    "example": "She went to work by bike yesterday.",
+    "exampleTrans": "她昨天骑车去上班。"
+  },
+  {
+    "name": "took",
+    "trans": [
+      "乘坐了（take 的过去式）"
+    ],
+    "usphone": "tʊk",
+    "ukphone": "tʊk",
+    "example": "Yesterday, she took the No.6 bus to work.",
+    "exampleTrans": "她昨天坐 6 路公交去上班。"
+  },
+  {
+    "name": "didn't",
+    "trans": [
+      "没有（过去否定）"
+    ],
+    "usphone": "ˈdɪdnt",
+    "ukphone": "ˈdɪdnt",
+    "example": "She didn't watch TV yesterday.",
+    "exampleTrans": "她昨天没看电视。"
+  },
+  {
+    "name": "did",
+    "trans": [
+      "（过去提问助动词）"
+    ],
+    "usphone": "dɪd",
+    "ukphone": "dɪd",
+    "example": "Did you watch TV yesterday?",
+    "exampleTrans": "你昨天看电视了吗？"
   }
 ]

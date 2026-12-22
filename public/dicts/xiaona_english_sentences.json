@@ -628,5 +628,89 @@
     "trans": [
       "她想读小说，但她必须先去上班。"
     ]
+  },
+  {
+    "name": "I am going to read novels tonight.",
+    "trans": [
+      "我今晚打算读小说。"
+    ]
+  },
+  {
+    "name": "She is going to take the No.6 bus to work tomorrow.",
+    "trans": [
+      "她明天打算坐 6 路公交去上班。"
+    ]
+  },
+  {
+    "name": "I am not going to watch TV tonight.",
+    "trans": [
+      "我今晚不打算看电视。"
+    ]
+  },
+  {
+    "name": "Are you going to read novels tonight?",
+    "trans": [
+      "你今晚打算读小说吗？"
+    ]
+  },
+  {
+    "name": "Is she going to go to work tomorrow?",
+    "trans": [
+      "她明天打算去上班吗？"
+    ]
+  },
+  {
+    "name": "Yesterday, she took the No.6 bus to work.",
+    "trans": [
+      "她昨天坐 6 路公交去上班。"
+    ]
+  },
+  {
+    "name": "Did you watch TV yesterday?",
+    "trans": [
+      "你昨天看电视了吗？"
+    ]
+  },
+  {
+    "name": "She didn't watch TV yesterday.",
+    "trans": [
+      "她昨天没看电视。"
+    ]
+  },
+  {
+    "name": "She went to work by bike yesterday.",
+    "trans": [
+      "她昨天骑车去上班。"
+    ]
+  },
+  {
+    "name": "What did you do yesterday?",
+    "trans": [
+      "你昨天做什么了？"
+    ]
+  },
+  {
+    "name": "What are you going to do tonight?",
+    "trans": [
+      "你今晚打算做什么？"
+    ]
+  },
+  {
+    "name": "She doesn't take the bus.",
+    "trans": [
+      "她平时不坐公交。"
+    ]
+  },
+  {
+    "name": "She didn't take the bus yesterday.",
+    "trans": [
+      "她昨天没坐公交。"
+    ]
+  },
+  {
+    "name": "She is not going to take the bus tomorrow.",
+    "trans": [
+      "她明天不打算坐公交。"
+    ]
   }
 ]
