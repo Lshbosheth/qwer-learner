@@ -1,10 +1,10 @@
 import { GalleryContext } from '.'
-import type { LanguageCategoryType } from '@/typings'
+import type { GalleryTabId } from '@/utils/galleryTabs'
 import { RadioGroup } from '@headlessui/react'
 import { useCallback, useContext } from 'react'
 
 export type LanguageTabOption = {
-  id: LanguageCategoryType
+  id: GalleryTabId
   name: string
   flag?: string
   emoji?: string
@@ -13,9 +13,10 @@ export type LanguageTabOption = {
 export const options: LanguageTabOption[] = [
   { id: 'ai', name: 'AI', emoji: '🤖' },
   { id: 'sentence', name: '小娜英语课', emoji: '📖' },
+  { id: 'xiaobing', name: '小冰英语课', emoji: '❄️' },
 ]
 
-export const visibleTabIds: LanguageCategoryType[] = options.map((option) => option.id)
+export const visibleTabIds: GalleryTabId[] = options.map((option) => option.id)
 
 export function LanguageTabSwitcher() {
   // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
@@ -24,7 +25,7 @@ export function LanguageTabSwitcher() {
   const onChangeTab = useCallback(
     (tab: string) => {
       setState((draft) => {
-        draft.currentLanguageTab = tab as LanguageCategoryType
+        draft.currentLanguageTab = tab as GalleryTabId
       })
     },
     [setState],

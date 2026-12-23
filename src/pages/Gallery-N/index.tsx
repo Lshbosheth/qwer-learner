@@ -4,7 +4,8 @@ import { LanguageTabSwitcher, visibleTabIds } from './LanguageTabSwitcher'
 import Layout from '@/components/Layout'
 import { dictionaries } from '@/resources/dictionary'
 import { currentDictInfoAtom } from '@/store'
-import type { Dictionary, LanguageCategoryType } from '@/typings'
+import type { Dictionary } from '@/typings'
+import { type GalleryTabId, getGalleryTabForDictionary } from '@/utils/galleryTabs'
 import groupBy, { groupByDictTags } from '@/utils/groupBy'
 import * as ScrollArea from '@radix-ui/react-scroll-area'
 import { useAtomValue } from 'jotai'
@@ -16,7 +17,7 @@ import { useImmer } from 'use-immer'
 import IconX from '~icons/tabler/x'
 
 export type GalleryState = {
-  currentLanguageTab: LanguageCategoryType
+  currentLanguageTab: GalleryTabId
 }
 
 const initialGalleryState: GalleryState = {
@@ -34,7 +35,7 @@ export default function GalleryPage() {
   const currentDictInfo = useAtomValue(currentDictInfoAtom)
 
   const { groupedByCategoryAndTag } = useMemo(() => {
-    const currentLanguageCategoryDicts = dictionaries.filter((dict) => dict.languageCategory === galleryState.currentLanguageTab)
+    const currentLanguageCategoryDicts = dictionaries.filter((dict) => getGalleryTabForDictionary(dict) === galleryState.currentLanguageTab)
     const groupedByCategory = Object.entries(groupBy(currentLanguageCategoryDicts, (dict) => dict.category))
     const groupedByCategoryAndTag = groupedByCategory.map(
       ([category, dicts]) => [category, groupByDictTags(dicts)] as [string, Record<string, Dictionary[]>],
@@ -52,9 +53,10 @@ export default function GalleryPage() {
   useHotkeys('enter,esc', onBack, { preventDefault: true })
 
   useEffect(() => {
-    if (currentDictInfo && visibleTabIds.includes(currentDictInfo.languageCategory)) {
+    const tab = getGalleryTabForDictionary(currentDictInfo)
+    if (visibleTabIds.includes(tab)) {
       setGalleryState((state) => {
-        state.currentLanguageTab = currentDictInfo.languageCategory
+        state.currentLanguageTab = tab
       })
     }
   }, [currentDictInfo, setGalleryState])
