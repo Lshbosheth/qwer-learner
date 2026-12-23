@@ -712,5 +712,77 @@
     "trans": [
       "她明天不打算坐公交。"
     ]
+  },
+  {
+    "name": "Could you help me, please?",
+    "trans": [
+      "你能帮我一下吗？"
+    ]
+  },
+  {
+    "name": "Could you say that again, please?",
+    "trans": [
+      "你能再说一遍吗？"
+    ]
+  },
+  {
+    "name": "Could you speak slowly, please?",
+    "trans": [
+      "你能说慢一点吗？"
+    ]
+  },
+  {
+    "name": "Sure.",
+    "trans": [
+      "好的。"
+    ]
+  },
+  {
+    "name": "She takes the bus to work.",
+    "trans": [
+      "她坐公交去上班。"
+    ]
+  },
+  {
+    "name": "She took the bus to work yesterday.",
+    "trans": [
+      "她昨天坐公交去上班。"
+    ]
+  },
+  {
+    "name": "She is going to take the bus to work tomorrow.",
+    "trans": [
+      "她明天打算坐公交去上班。"
+    ]
+  },
+  {
+    "name": "Would you like to read novels?",
+    "trans": [
+      "你想读小说吗？"
+    ]
+  },
+  {
+    "name": "Would you like this novel?",
+    "trans": [
+      "你要这本小说吗？"
+    ]
+  },
+  {
+    "name": "Yes, please.",
+    "trans": [
+      "好的，谢谢。"
+    ]
+  },
+  {
+    "name": "No, thanks.",
+    "trans": [
+      "不用了，谢谢。"
+    ]
+  },
+  {
+    "name": "I'm going to read novels tonight.",
+    "trans": [
+      "我今晚打算读小说。"
+    ]
   }
 ]

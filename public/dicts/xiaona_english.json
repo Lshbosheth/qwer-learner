@@ -929,5 +929,95 @@
     "ukphone": "dɪd",
     "example": "Did you watch TV yesterday?",
     "exampleTrans": "你昨天看电视了吗？"
+  },
+  {
+    "name": "could you",
+    "trans": [
+      "能请你……吗（礼貌请求）"
+    ],
+    "usphone": "kʊd juː",
+    "ukphone": "kʊd juː",
+    "example": "Could you help me, please?",
+    "exampleTrans": "你能帮我一下吗？"
+  },
+  {
+    "name": "say that again",
+    "trans": [
+      "再说一遍"
+    ],
+    "usphone": "seɪ ðæt əˈɡen",
+    "ukphone": "seɪ ðæt əˈɡen",
+    "example": "Could you say that again, please?",
+    "exampleTrans": "你能再说一遍吗？"
+  },
+  {
+    "name": "slowly",
+    "trans": [
+      "慢慢地"
+    ],
+    "usphone": "ˈsloʊli",
+    "ukphone": "ˈsləʊli",
+    "example": "Could you speak slowly, please?",
+    "exampleTrans": "你能说慢一点吗？"
+  },
+  {
+    "name": "sure",
+    "trans": [
+      "好的；当然"
+    ],
+    "usphone": "ʃʊr",
+    "ukphone": "ʃʊə",
+    "example": "Sure, I can help you.",
+    "exampleTrans": "当然，我可以帮你。"
+  },
+  {
+    "name": "please",
+    "trans": [
+      "请"
+    ],
+    "usphone": "pliːz",
+    "ukphone": "pliːz",
+    "example": "Help me, please.",
+    "exampleTrans": "请帮我一下。"
+  },
+  {
+    "name": "speak",
+    "trans": [
+      "说；讲"
+    ],
+    "usphone": "spiːk",
+    "ukphone": "spiːk",
+    "example": "Could you speak slowly, please?",
+    "exampleTrans": "你能说慢一点吗？"
+  },
+  {
+    "name": "would you like",
+    "trans": [
+      "你要不要；你想不想（礼貌询问）"
+    ],
+    "usphone": "wʊd juː laɪk",
+    "ukphone": "wʊd juː laɪk",
+    "example": "Would you like this novel?",
+    "exampleTrans": "你要这本小说吗？"
+  },
+  {
+    "name": "yes please",
+    "trans": [
+      "好的，谢谢"
+    ],
+    "usphone": "jes pliːz",
+    "ukphone": "jes pliːz",
+    "example": "Would you like this novel? Yes, please.",
+    "exampleTrans": "你要这本小说吗？好的，谢谢。"
+  },
+  {
+    "name": "no thanks",
+    "trans": [
+      "不用了，谢谢"
+    ],
+    "usphone": "noʊ θæŋks",
+    "ukphone": "nəʊ θæŋks",
+    "example": "Would you like to watch TV? No, thanks.",
+    "exampleTrans": "你想看电视吗？不用了，谢谢。"
   }
 ]
