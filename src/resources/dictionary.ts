@@ -4298,6 +4298,28 @@ const customDicts: DictionaryResource[] = [
     language: 'en',
     languageCategory: 'sentence',
   },
+  {
+    id: 'xiaobing-english',
+    name: '小冰英语课 · 单词',
+    description: '口语练习中扩展的词汇',
+    category: '个人英语',
+    tags: ['单词'],
+    url: '/dicts/xiaobing_english.json',
+    length: 10,
+    language: 'en',
+    languageCategory: 'sentence',
+  },
+  {
+    id: 'xiaobing-english-sentences',
+    name: '小冰英语课 · 句子',
+    description: '口语与听写练习扩展句子',
+    category: '个人英语',
+    tags: ['句子'],
+    url: '/dicts/xiaobing_english_sentences.json',
+    length: 24,
+    language: 'en',
+    languageCategory: 'sentence',
+  },
 ]
 // add-dict:end
 

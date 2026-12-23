@@ -1,0 +1,146 @@
+[
+  {
+    "name": "This is delicious.",
+    "trans": [
+      "这个很好吃。"
+    ]
+  },
+  {
+    "name": "I'm thirsty.",
+    "trans": [
+      "我渴了。"
+    ]
+  },
+  {
+    "name": "I have breakfast.",
+    "trans": [
+      "我吃早餐。"
+    ]
+  },
+  {
+    "name": "I have lunch.",
+    "trans": [
+      "我吃午餐。"
+    ]
+  },
+  {
+    "name": "This restaurant is good.",
+    "trans": [
+      "这家餐厅不错。"
+    ]
+  },
+  {
+    "name": "Nice one!",
+    "trans": [
+      "干得漂亮！"
+    ]
+  },
+  {
+    "name": "Next one, please.",
+    "trans": [
+      "请来下一个。"
+    ]
+  },
+  {
+    "name": "I usually drink coffee.",
+    "trans": [
+      "我通常喝咖啡。"
+    ]
+  },
+  {
+    "name": "She is an engineer.",
+    "trans": [
+      "她是一名工程师。"
+    ]
+  },
+  {
+    "name": "See you tomorrow.",
+    "trans": [
+      "明天见。"
+    ]
+  },
+  {
+    "name": "See you tonight.",
+    "trans": [
+      "今晚见。"
+    ]
+  },
+  {
+    "name": "We study together.",
+    "trans": [
+      "我们一起学习。"
+    ]
+  },
+  {
+    "name": "My birthday is in December.",
+    "trans": [
+      "我的生日在十二月。"
+    ]
+  },
+  {
+    "name": "I went to work yesterday.",
+    "trans": [
+      "我昨天去上班了。"
+    ]
+  },
+  {
+    "name": "I went to work.",
+    "trans": [
+      "我去上班了。"
+    ]
+  },
+  {
+    "name": "I bought a coffee.",
+    "trans": [
+      "我买了一杯咖啡。"
+    ]
+  },
+  {
+    "name": "I buy coffee.",
+    "trans": [
+      "我买咖啡。"
+    ]
+  },
+  {
+    "name": "I took the bus yesterday.",
+    "trans": [
+      "我昨天坐了公交车。"
+    ]
+  },
+  {
+    "name": "I didn't go to work yesterday.",
+    "trans": [
+      "我昨天没去上班。"
+    ]
+  },
+  {
+    "name": "Did you go yesterday?",
+    "trans": [
+      "你昨天去了吗？"
+    ]
+  },
+  {
+    "name": "You didn't go yesterday.",
+    "trans": [
+      "你昨天没去。"
+    ]
+  },
+  {
+    "name": "Did she watch TV yesterday?",
+    "trans": [
+      "她昨天看电视了吗？"
+    ]
+  },
+  {
+    "name": "She did watch TV yesterday.",
+    "trans": [
+      "她昨天确实看了电视。"
+    ]
+  },
+  {
+    "name": "She watched TV yesterday.",
+    "trans": [
+      "她昨天看了电视。"
+    ]
+  }
+]

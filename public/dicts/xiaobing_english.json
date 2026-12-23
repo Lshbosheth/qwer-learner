@@ -1,0 +1,102 @@
+[
+  {
+    "name": "thirsty",
+    "trans": [
+      "口渴的"
+    ],
+    "usphone": "ˈθɜːrsti",
+    "ukphone": "ˈθɜːsti",
+    "example": "I'm thirsty.",
+    "exampleTrans": "我渴了。"
+  },
+  {
+    "name": "breakfast",
+    "trans": [
+      "早餐"
+    ],
+    "usphone": "ˈbrekfəst",
+    "ukphone": "ˈbrekfəst",
+    "example": "I have breakfast.",
+    "exampleTrans": "我吃早餐。"
+  },
+  {
+    "name": "lunch",
+    "trans": [
+      "午餐"
+    ],
+    "usphone": "lʌntʃ",
+    "ukphone": "lʌntʃ",
+    "example": "I have lunch.",
+    "exampleTrans": "我吃午餐。"
+  },
+  {
+    "name": "restaurant",
+    "trans": [
+      "餐厅"
+    ],
+    "usphone": "ˈrestərɑːnt",
+    "ukphone": "ˈrestərɒnt",
+    "example": "This restaurant is good.",
+    "exampleTrans": "这家餐厅不错。"
+  },
+  {
+    "name": "nice one",
+    "trans": [
+      "干得漂亮；不错"
+    ],
+    "usphone": "naɪs wʌn",
+    "ukphone": "naɪs wʌn",
+    "example": "Nice one!",
+    "exampleTrans": "干得漂亮！"
+  },
+  {
+    "name": "next one",
+    "trans": [
+      "下一个"
+    ],
+    "usphone": "nekst wʌn",
+    "ukphone": "nekst wʌn",
+    "example": "Next one, please.",
+    "exampleTrans": "请来下一个。"
+  },
+  {
+    "name": "together",
+    "trans": [
+      "一起"
+    ],
+    "usphone": "təˈɡeðər",
+    "ukphone": "təˈɡeðə",
+    "example": "We study together.",
+    "exampleTrans": "我们一起学习。"
+  },
+  {
+    "name": "buy",
+    "trans": [
+      "买"
+    ],
+    "usphone": "baɪ",
+    "ukphone": "baɪ",
+    "example": "I buy coffee.",
+    "exampleTrans": "我买咖啡。"
+  },
+  {
+    "name": "bought",
+    "trans": [
+      "买了（buy 的过去式）"
+    ],
+    "usphone": "bɔːt",
+    "ukphone": "bɔːt",
+    "example": "I bought a coffee.",
+    "exampleTrans": "我买了一杯咖啡。"
+  },
+  {
+    "name": "birthday",
+    "trans": [
+      "生日"
+    ],
+    "usphone": "ˈbɜːrθdeɪ",
+    "ukphone": "ˈbɜːθdeɪ",
+    "example": "My birthday is in December.",
+    "exampleTrans": "我的生日在十二月。"
+  }
+]
