@@ -1019,5 +1019,55 @@
     "ukphone": "nəʊ θæŋks",
     "example": "Would you like to watch TV? No, thanks.",
     "exampleTrans": "你想看电视吗？不用了，谢谢。"
+  },
+  {
+    "name": "I'd like",
+    "trans": [
+      "我想要"
+    ],
+    "usphone": "aɪd laɪk",
+    "ukphone": "aɪd laɪk",
+    "example": "I'd like this novel.",
+    "exampleTrans": "我想要这本小说。"
+  },
+  {
+    "name": "I'd like to",
+    "trans": [
+      "我想做"
+    ],
+    "usphone": "aɪd laɪk tuː",
+    "ukphone": "aɪd laɪk tuː",
+    "example": "I'd like to read novels tonight.",
+    "exampleTrans": "我今晚想读小说。"
+  },
+  {
+    "name": "she'd like",
+    "trans": [
+      "她想要"
+    ],
+    "usphone": "ʃiːd laɪk",
+    "ukphone": "ʃiːd laɪk",
+    "example": "She'd like this one.",
+    "exampleTrans": "她想要这个。"
+  },
+  {
+    "name": "some",
+    "trans": [
+      "一些"
+    ],
+    "usphone": "sʌm",
+    "ukphone": "sʌm",
+    "example": "I'd like some water, please.",
+    "exampleTrans": "我想要点水，谢谢。"
+  },
+  {
+    "name": "water",
+    "trans": [
+      "水"
+    ],
+    "usphone": "ˈwɔːtər",
+    "ukphone": "ˈwɔːtə",
+    "example": "Would you like some water?",
+    "exampleTrans": "你要来点水吗？"
   }
 ]
