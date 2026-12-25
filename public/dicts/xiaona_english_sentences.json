@@ -874,5 +874,83 @@
     "trans": [
       "她今晚想读小说。"
     ]
+  },
+  {
+    "name": "Can I have some water, please?",
+    "trans": [
+      "能给我点水吗？"
+    ]
+  },
+  {
+    "name": "Can I have a novel, please?",
+    "trans": [
+      "能给我一本小说吗？"
+    ]
+  },
+  {
+    "name": "Can I have some food, please?",
+    "trans": [
+      "能给我点吃的吗？"
+    ]
+  },
+  {
+    "name": "Can I have that one, please?",
+    "trans": [
+      "能给我那个吗？"
+    ]
+  },
+  {
+    "name": "She is in a shop.",
+    "trans": [
+      "她在商店里。"
+    ]
+  },
+  {
+    "name": "Do you have any novels?",
+    "trans": [
+      "你们有小说吗？"
+    ]
+  },
+  {
+    "name": "Yes, we do.",
+    "trans": [
+      "有。"
+    ]
+  },
+  {
+    "name": "No, we don't.",
+    "trans": [
+      "没有。"
+    ]
+  },
+  {
+    "name": "Do you have any water?",
+    "trans": [
+      "你们有水吗？"
+    ]
+  },
+  {
+    "name": "Do you have any food?",
+    "trans": [
+      "你们有吃的吗？"
+    ]
+  },
+  {
+    "name": "It is 30 yuan.",
+    "trans": [
+      "30 元。"
+    ]
+  },
+  {
+    "name": "He'd like this novel.",
+    "trans": [
+      "他想要这本小说。"
+    ]
+  },
+  {
+    "name": "He is in a shop.",
+    "trans": [
+      "他在商店里。"
+    ]
   }
 ]

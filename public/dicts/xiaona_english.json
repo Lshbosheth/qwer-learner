@@ -1069,5 +1069,75 @@
     "ukphone": "ˈwɔːtə",
     "example": "Would you like some water?",
     "exampleTrans": "你要来点水吗？"
+  },
+  {
+    "name": "can I have",
+    "trans": [
+      "我能要吗"
+    ],
+    "usphone": "kən aɪ hæv",
+    "ukphone": "kən aɪ hæv",
+    "example": "Can I have some water, please?",
+    "exampleTrans": "能给我点水吗？"
+  },
+  {
+    "name": "shop",
+    "trans": [
+      "商店"
+    ],
+    "usphone": "ʃɑːp",
+    "ukphone": "ʃɒp",
+    "example": "She is in a shop.",
+    "exampleTrans": "她在商店里。"
+  },
+  {
+    "name": "he'd like",
+    "trans": [
+      "他想要"
+    ],
+    "usphone": "hiːd laɪk",
+    "ukphone": "hiːd laɪk",
+    "example": "He'd like this novel.",
+    "exampleTrans": "他想要这本小说。"
+  },
+  {
+    "name": "do you have",
+    "trans": [
+      "你们有吗"
+    ],
+    "usphone": "duː juː hæv",
+    "ukphone": "duː juː hæv",
+    "example": "Do you have any novels?",
+    "exampleTrans": "你们有小说吗？"
+  },
+  {
+    "name": "any",
+    "trans": [
+      "任何/一些（提问用）"
+    ],
+    "usphone": "ˈeni",
+    "ukphone": "ˈeni",
+    "example": "Do you have any water?",
+    "exampleTrans": "你们有水吗？"
+  },
+  {
+    "name": "we",
+    "trans": [
+      "我们"
+    ],
+    "usphone": "wiː",
+    "ukphone": "wiː",
+    "example": "Yes, we do.",
+    "exampleTrans": "有。"
+  },
+  {
+    "name": "yuan",
+    "trans": [
+      "元"
+    ],
+    "usphone": "juˈɑːn",
+    "ukphone": "juˈɑːn",
+    "example": "It is 30 yuan.",
+    "exampleTrans": "30 元。"
   }
 ]
