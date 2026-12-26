@@ -952,5 +952,89 @@
     "trans": [
       "他在商店里。"
     ]
+  },
+  {
+    "name": "Where is the novel?",
+    "trans": [
+      "小说在哪儿？"
+    ]
+  },
+  {
+    "name": "It's on the desk.",
+    "trans": [
+      "它在桌子上。"
+    ]
+  },
+  {
+    "name": "It's under the desk.",
+    "trans": [
+      "它在桌子下。"
+    ]
+  },
+  {
+    "name": "It's next to the desk.",
+    "trans": [
+      "它在桌子旁边。"
+    ]
+  },
+  {
+    "name": "Where are the novels?",
+    "trans": [
+      "小说们在哪儿？"
+    ]
+  },
+  {
+    "name": "They're on the desk.",
+    "trans": [
+      "它们在桌子上。"
+    ]
+  },
+  {
+    "name": "Where is the water?",
+    "trans": [
+      "水在哪儿？"
+    ]
+  },
+  {
+    "name": "His novel is under the desk.",
+    "trans": [
+      "他的小说在桌子下。"
+    ]
+  },
+  {
+    "name": "Excuse me, how can I get to the shop?",
+    "trans": [
+      "打扰一下，我怎么去商店？"
+    ]
+  },
+  {
+    "name": "Go straight, then turn left.",
+    "trans": [
+      "直走，然后左转。"
+    ]
+  },
+  {
+    "name": "Go straight, then turn right.",
+    "trans": [
+      "直走，然后右转。"
+    ]
+  },
+  {
+    "name": "It's on your left.",
+    "trans": [
+      "它在你左边。"
+    ]
+  },
+  {
+    "name": "It's on your right.",
+    "trans": [
+      "它在你右边。"
+    ]
+  },
+  {
+    "name": "She goes straight, then turns left.",
+    "trans": [
+      "她直走，然后左转。"
+    ]
   }
 ]

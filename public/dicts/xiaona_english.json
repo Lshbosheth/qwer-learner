@@ -1139,5 +1139,125 @@
     "ukphone": "juˈɑːn",
     "example": "It is 30 yuan.",
     "exampleTrans": "30 元。"
+  },
+  {
+    "name": "where is",
+    "trans": [
+      "在哪儿"
+    ],
+    "usphone": "weər ɪz",
+    "ukphone": "weə ɪz",
+    "example": "Where is the novel?",
+    "exampleTrans": "小说在哪儿？"
+  },
+  {
+    "name": "under",
+    "trans": [
+      "在……下"
+    ],
+    "usphone": "ˈʌndər",
+    "ukphone": "ˈʌndə",
+    "example": "It's under the desk.",
+    "exampleTrans": "它在桌子下。"
+  },
+  {
+    "name": "next to",
+    "trans": [
+      "在……旁边"
+    ],
+    "usphone": "nekst tuː",
+    "ukphone": "nekst tuː",
+    "example": "It's next to the desk.",
+    "exampleTrans": "它在桌子旁边。"
+  },
+  {
+    "name": "they're",
+    "trans": [
+      "它们是"
+    ],
+    "usphone": "ðeər",
+    "ukphone": "ðeə",
+    "example": "They're on the desk.",
+    "exampleTrans": "它们在桌子上。"
+  },
+  {
+    "name": "excuse me",
+    "trans": [
+      "打扰一下"
+    ],
+    "usphone": "ɪkˈskjuːz miː",
+    "ukphone": "ɪkˈskjuːz miː",
+    "example": "Excuse me, how can I get to the shop?",
+    "exampleTrans": "打扰一下，我怎么去商店？"
+  },
+  {
+    "name": "get to",
+    "trans": [
+      "到达"
+    ],
+    "usphone": "ɡet tuː",
+    "ukphone": "ɡet tuː",
+    "example": "How can I get to the shop?",
+    "exampleTrans": "我怎么去商店？"
+  },
+  {
+    "name": "go straight",
+    "trans": [
+      "直走"
+    ],
+    "usphone": "ɡoʊ streɪt",
+    "ukphone": "ɡəʊ streɪt",
+    "example": "Go straight, then turn left.",
+    "exampleTrans": "直走，然后左转。"
+  },
+  {
+    "name": "turn left",
+    "trans": [
+      "左转"
+    ],
+    "usphone": "tɜːrn left",
+    "ukphone": "tɜːn left",
+    "example": "Go straight, then turn left.",
+    "exampleTrans": "直走，然后左转。"
+  },
+  {
+    "name": "turn right",
+    "trans": [
+      "右转"
+    ],
+    "usphone": "tɜːrn raɪt",
+    "ukphone": "tɜːn raɪt",
+    "example": "Go straight, then turn right.",
+    "exampleTrans": "直走，然后右转。"
+  },
+  {
+    "name": "then",
+    "trans": [
+      "然后"
+    ],
+    "usphone": "ðen",
+    "ukphone": "ðen",
+    "example": "Go straight, then turn left.",
+    "exampleTrans": "直走，然后左转。"
+  },
+  {
+    "name": "on your left",
+    "trans": [
+      "在你左边"
+    ],
+    "usphone": "ɑːn jʊr left",
+    "ukphone": "ɒn jɔː left",
+    "example": "It's on your left.",
+    "exampleTrans": "它在你左边。"
+  },
+  {
+    "name": "on your right",
+    "trans": [
+      "在你右边"
+    ],
+    "usphone": "ɑːn jʊr raɪt",
+    "ukphone": "ɒn jɔː raɪt",
+    "example": "It's on your right.",
+    "exampleTrans": "它在你右边。"
   }
 ]
