@@ -1259,5 +1259,55 @@
     "ukphone": "ɒn jɔː raɪt",
     "example": "It's on your right.",
     "exampleTrans": "它在你右边。"
+  },
+  {
+    "name": "how long",
+    "trans": [
+      "多久"
+    ],
+    "usphone": "haʊ lɔːŋ",
+    "ukphone": "haʊ lɒŋ",
+    "example": "How long does it take to get to the shop?",
+    "exampleTrans": "去商店要多久？"
+  },
+  {
+    "name": "it takes",
+    "trans": [
+      "要花费"
+    ],
+    "usphone": "ɪt teɪks",
+    "ukphone": "ɪt teɪks",
+    "example": "It takes ten minutes.",
+    "exampleTrans": "要十分钟。"
+  },
+  {
+    "name": "minute",
+    "trans": [
+      "分钟"
+    ],
+    "usphone": "ˈmɪnɪt",
+    "ukphone": "ˈmɪnɪt",
+    "example": "It takes ten minutes.",
+    "exampleTrans": "要十分钟。"
+  },
+  {
+    "name": "ten",
+    "trans": [
+      "十"
+    ],
+    "usphone": "ten",
+    "ukphone": "ten",
+    "example": "It takes ten minutes.",
+    "exampleTrans": "要十分钟。"
+  },
+  {
+    "name": "fifteen",
+    "trans": [
+      "十五"
+    ],
+    "usphone": "ˌfɪfˈtiːn",
+    "ukphone": "ˌfɪfˈtiːn",
+    "example": "It takes fifteen minutes by bike.",
+    "exampleTrans": "骑车要十五分钟。"
   }
 ]

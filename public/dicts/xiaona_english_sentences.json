@@ -1036,5 +1036,35 @@
     "trans": [
       "她直走，然后左转。"
     ]
+  },
+  {
+    "name": "How long does it take to get to the shop?",
+    "trans": [
+      "去商店要多久？"
+    ]
+  },
+  {
+    "name": "It takes ten minutes.",
+    "trans": [
+      "要十分钟。"
+    ]
+  },
+  {
+    "name": "It takes fifteen minutes by bike.",
+    "trans": [
+      "骑车要十五分钟。"
+    ]
+  },
+  {
+    "name": "How long does it take by bike?",
+    "trans": [
+      "骑车要多久？"
+    ]
+  },
+  {
+    "name": "I have a headache.",
+    "trans": [
+      "我头痛。"
+    ]
   }
 ]
