@@ -1,9 +1,16 @@
+import Tooltip from '@/components/Tooltip'
+import type { WordPronunciationIconRef } from '@/components/WordPronunciationIcon'
+import { WordPronunciationIcon } from '@/components/WordPronunciationIcon'
 import useKeySounds from '@/hooks/useKeySounds'
 import { TypingContext, TypingStateActionType } from '@/pages/Typing/store'
 import type { TypingStateAction } from '@/pages/Typing/store'
+import { currentDictInfoAtom, pronunciationIsOpenAtom } from '@/store'
+import { CTRL } from '@/utils'
 import type { LetterMistakes } from '@/utils/db/record'
 import { PARAGRAPH_WPM_CHARS_PER_WORD, computeParagraphStats, getParagraphChars, normalizeParagraphText } from '@/utils/paragraphTyping'
+import { useAtomValue } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
+import { useHotkeys } from 'react-hotkeys-hook'
 
 function formatDuration(ms: number): string {
   const seconds = Math.max(ms, 0) / 1000
@@ -19,6 +26,9 @@ export default function ParagraphPanel() {
   // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
   const { state, dispatch } = useContext(TypingContext)!
   const [playKeySound, playBeepSound, playHintSound] = useKeySounds()
+  const currentDictInfo = useAtomValue(currentDictInfoAtom)
+  const pronunciationIsOpen = useAtomValue(pronunciationIsOpenAtom)
+  const wordPronunciationIconRef = useRef<WordPronunciationIconRef>(null)
 
   const currentWord = state.chapterData.words[state.chapterData.index]
   const targetText = useMemo(() => normalizeParagraphText(currentWord?.name ?? ''), [currentWord?.name])
@@ -43,6 +53,29 @@ export default function ParagraphPanel() {
     activeSinceRef.current = null
     finishedRef.current = false
   }, [state.chapterData.userInputLogs, state.chapterData.index, targetText])
+
+  // 开始本段时自动朗读整段；朗读开关与快捷键 Ctrl + J 复用现有发音配置
+  const autoPlayKeyRef = useRef<unknown>(null)
+  useEffect(() => {
+    if (state.isTyping && input.length === 0 && targetText) {
+      // 同一个章节会话只自动朗读一次，避免 React StrictMode 重复触发
+      if (autoPlayKeyRef.current === state.chapterData.userInputLogs) return
+      autoPlayKeyRef.current = state.chapterData.userInputLogs
+      wordPronunciationIconRef.current?.play?.()
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.isTyping, input.length, targetText, state.chapterData.userInputLogs])
+
+  useHotkeys(
+    'ctrl+j',
+    () => {
+      if (state.isTyping) {
+        wordPronunciationIconRef.current?.play?.()
+      }
+    },
+    [state.isTyping],
+    { enableOnFormTags: true, preventDefault: true },
+  )
 
   // 计时：第一次按键开始，暂停时冻结，继续时累加
   useEffect(() => {
@@ -166,6 +199,18 @@ export default function ParagraphPanel() {
       </div>
 
       <div className="relative flex w-full max-w-4xl flex-1 items-center justify-center overflow-y-auto px-4">
+        {pronunciationIsOpen && (
+          <div className="absolute right-2 top-2 z-20 h-9 w-9">
+            <Tooltip content={`快捷键${CTRL} + J`}>
+              <WordPronunciationIcon
+                word={currentWord}
+                lang={currentDictInfo.language}
+                ref={wordPronunciationIconRef}
+                className="h-full w-full"
+              />
+            </Tooltip>
+          </div>
+        )}
         {!state.isTyping && (
           <div className="absolute inset-0 z-10 flex items-center justify-center rounded-2xl backdrop-blur-sm">
             <p className="select-none text-center text-xl text-gray-600 dark:text-gray-50">
