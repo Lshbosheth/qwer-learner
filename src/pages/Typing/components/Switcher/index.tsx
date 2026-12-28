@@ -12,14 +12,17 @@ import { CTRL } from '@/utils'
 import { useAtom } from 'jotai'
 import { useContext } from 'react'
 import { useHotkeys } from 'react-hotkeys-hook'
+import { useNavigate } from 'react-router-dom'
 import IconMoon from '~icons/heroicons/moon-solid'
 import IconSun from '~icons/heroicons/sun-solid'
+import IconFileText from '~icons/tabler/file-text'
 import IconLanguage from '~icons/tabler/language'
 import IconLanguageOff from '~icons/tabler/language-off'
 
 export default function Switcher() {
   const [isOpenDarkMode, setIsOpenDarkMode] = useAtom(isOpenDarkModeAtom)
   const { state, dispatch } = useContext(TypingContext) ?? {}
+  const navigate = useNavigate()
 
   const changeDarkModeState = () => {
     setIsOpenDarkMode((old) => !old)
@@ -64,6 +67,20 @@ export default function Switcher() {
           aria-label={`开关释义显示（${CTRL} + Shift + V）`}
         >
           {state?.isTransVisible ? <IconLanguage /> : <IconLanguageOff />}
+        </button>
+      </Tooltip>
+
+      <Tooltip className="h-7 w-7" content="段落练习">
+        <button
+          className="p-[2px] text-lg text-indigo-500 focus:outline-none"
+          type="button"
+          onClick={(e) => {
+            navigate('/paragraph')
+            e.currentTarget.blur()
+          }}
+          aria-label="段落练习"
+        >
+          <IconFileText />
         </button>
       </Tooltip>
 
