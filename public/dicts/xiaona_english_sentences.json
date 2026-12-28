@@ -1066,5 +1066,41 @@
     "trans": [
       "我头痛。"
     ]
+  },
+  {
+    "name": "You mustn't go.",
+    "trans": [
+      "你不许去。"
+    ]
+  },
+  {
+    "name": "You don't have to go.",
+    "trans": [
+      "你不用去。"
+    ]
+  },
+  {
+    "name": "You should sleep.",
+    "trans": [
+      "你应该睡觉。"
+    ]
+  },
+  {
+    "name": "You shouldn't go to the shop.",
+    "trans": [
+      "你不应该去商店。"
+    ]
+  },
+  {
+    "name": "I have to work on Monday.",
+    "trans": [
+      "我周一必须上班。"
+    ]
+  },
+  {
+    "name": "She has a headache.",
+    "trans": [
+      "她头痛。"
+    ]
   }
 ]

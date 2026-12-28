@@ -1309,5 +1309,65 @@
     "ukphone": "ˌfɪfˈtiːn",
     "example": "It takes fifteen minutes by bike.",
     "exampleTrans": "骑车要十五分钟。"
+  },
+  {
+    "name": "must",
+    "trans": [
+      "必须"
+    ],
+    "usphone": "mʌst",
+    "ukphone": "mʌst",
+    "example": "I must go.",
+    "exampleTrans": "我必须去。"
+  },
+  {
+    "name": "mustn't",
+    "trans": [
+      "不许；禁止"
+    ],
+    "usphone": "ˈmʌsnt",
+    "ukphone": "ˈmʌsnt",
+    "example": "You mustn't go.",
+    "exampleTrans": "你不许去。"
+  },
+  {
+    "name": "should",
+    "trans": [
+      "应该"
+    ],
+    "usphone": "ʃʊd",
+    "ukphone": "ʃʊd",
+    "example": "You should sleep.",
+    "exampleTrans": "你应该睡觉。"
+  },
+  {
+    "name": "shouldn't",
+    "trans": [
+      "不应该"
+    ],
+    "usphone": "ˈʃʊdnt",
+    "ukphone": "ˈʃʊdnt",
+    "example": "You shouldn't go to the shop.",
+    "exampleTrans": "你不应该去商店。"
+  },
+  {
+    "name": "headache",
+    "trans": [
+      "头痛"
+    ],
+    "usphone": "ˈhedeɪk",
+    "ukphone": "ˈhedeɪk",
+    "example": "She has a headache.",
+    "exampleTrans": "她头痛。"
+  },
+  {
+    "name": "sleep",
+    "trans": [
+      "睡觉"
+    ],
+    "usphone": "sliːp",
+    "ukphone": "sliːp",
+    "example": "You should sleep.",
+    "exampleTrans": "你应该睡觉。"
   }
 ]
