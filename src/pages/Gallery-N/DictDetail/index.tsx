@@ -9,6 +9,7 @@ import { Tabs, TabsContent } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
 import { currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
 import type { Dictionary } from '@/typings'
+import { getDictionaryUnit, isParagraphDictionary } from '@/utils/paragraphDict'
 import range from '@/utils/range'
 import { useAtom, useSetAtom } from 'jotai'
 import { useCallback, useMemo, useState } from 'react'
@@ -85,9 +86,11 @@ export default function DictDetail({
     <div className="flex flex-col rounded-[4rem] px-4 py-3 pl-5 text-gray-800 dark:text-gray-300">
       <div className="text relative flex h-40 flex-col gap-2">
         <h3 className="text-2xl font-semibold">{dict.name}</h3>
-        <p className="mt-1">{dict.chapterCount} 章节</p>
+        <p className="mt-1">
+          {dict.chapterCount} {isParagraphDictionary(dict) ? '段' : '章节'}
+        </p>
         <p>
-          共 {dict.length} {dict.languageCategory === 'sentence' ? '句' : '词'}
+          共 {dict.length} {getDictionaryUnit(dict)}
         </p>
         <p>{dict.description}</p>
         <div className="absolute bottom-5 right-4">
@@ -135,7 +138,11 @@ export default function DictDetail({
                     chapterIndex={chapterDictIDs ? 0 : undefined}
                     checked={chapter === index}
                     dictID={chapterDictIDs?.[index] ?? dict.id}
-                    label={chapterLabels?.[index] ?? dict.chapterLabels?.[index]}
+                    label={
+                      chapterLabels?.[index] ??
+                      dict.chapterLabels?.[index] ??
+                      (isParagraphDictionary(dict) ? `第 ${index + 1} 段` : undefined)
+                    }
                     onChange={onChapterChange ?? onChangeChapter}
                   />
                 ))}

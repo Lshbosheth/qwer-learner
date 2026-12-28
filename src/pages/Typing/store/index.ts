@@ -59,6 +59,7 @@ export enum TypingStateActionType {
   SET_IS_LOOP_SINGLE_WORD = 'SET_IS_LOOP_SINGLE_WORD',
   TOGGLE_IS_LOOP_SINGLE_WORD = 'TOGGLE_IS_LOOP_SINGLE_WORD',
   SET_REVISION_INDEX = 'SET_REVISION_INDEX',
+  REPORT_PARAGRAPH_RESULT = 'REPORT_PARAGRAPH_RESULT',
 }
 
 export type TypingStateAction =
@@ -86,6 +87,16 @@ export type TypingStateAction =
   | { type: TypingStateActionType.SET_IS_SAVING_RECORD; payload: boolean }
   | { type: TypingStateActionType.SET_IS_LOOP_SINGLE_WORD; payload: boolean }
   | { type: TypingStateActionType.TOGGLE_IS_LOOP_SINGLE_WORD }
+  | {
+      type: TypingStateActionType.REPORT_PARAGRAPH_RESULT
+      payload: {
+        correctCount: number
+        wrongCount: number
+        totalChars: number
+        elapsedMs: number
+        letterMistake: LetterMistakes
+      }
+    }
 
 type Dispatch = (action: TypingStateAction) => void
 
@@ -184,6 +195,30 @@ export const typingReducer = (state: TypingState, action: TypingStateAction) => 
       newState.isTyping = true
       newState.isTransVisible = state.isTransVisible
       return newState
+    }
+    case TypingStateActionType.REPORT_PARAGRAPH_RESULT: {
+      const { correctCount, wrongCount, totalChars, elapsedMs, letterMistake } = action.payload
+      const wordLog = state.chapterData.userInputLogs[state.chapterData.index]
+      if (wordLog) {
+        state.chapterData.correctCount += correctCount - wordLog.correctCount
+        state.chapterData.wrongCount += wrongCount - wordLog.wrongCount
+        wordLog.correctCount = correctCount
+        wordLog.wrongCount = wrongCount
+        wordLog.LetterMistakes = letterMistake
+      } else {
+        state.chapterData.correctCount += correctCount
+        state.chapterData.wrongCount += wrongCount
+      }
+      state.paragraphResult = {
+        elapsedMs,
+        totalChars,
+        correctChars: correctCount,
+        wrongChars: wrongCount,
+      }
+      state.timerData.time = Math.max(1, Math.round(elapsedMs / 1000))
+      state.timerData.accuracy = totalChars > 0 ? Math.round((correctCount / totalChars) * 100) : 0
+      state.timerData.wpm = Math.round(correctCount / 5 / (Math.max(elapsedMs, 1) / 60000))
+      break
     }
     case TypingStateActionType.TOGGLE_TRANS_VISIBLE:
       state.isTransVisible = !state.isTransVisible

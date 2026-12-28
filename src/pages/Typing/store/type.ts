@@ -41,6 +41,13 @@ export type WrongWordData = {
   }>
 }
 
+export type ParagraphResult = {
+  elapsedMs: number
+  totalChars: number
+  correctChars: number
+  wrongChars: number
+}
+
 export type TypingState = {
   chapterData: ChapterData
   timerData: TimerData
@@ -51,4 +58,6 @@ export type TypingState = {
   isLoopSingleWord: boolean
   // 是否正在保存数据
   isSavingRecord: boolean
+  // 段落练习完成后保存的段落级成绩
+  paragraphResult?: ParagraphResult
 }

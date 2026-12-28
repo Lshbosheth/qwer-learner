@@ -2,6 +2,7 @@ import { CHAPTER_LENGTH } from '@/constants'
 import { currentChapterAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
 import type { Word, WordWithIndex } from '@/typings/index'
 import { AI_DAILY_WORDS_PER_DAY, isAIDailyDictionary } from '@/utils/aiDaily'
+import { isParagraphDictionary } from '@/utils/paragraphDict'
 import { wordListFetcher } from '@/utils/wordListFetcher'
 import { useAtom, useAtomValue } from 'jotai'
 import { useMemo } from 'react'
@@ -22,6 +23,7 @@ export function useWordList(): UseWordListResult {
   const { isReviewMode, reviewRecord } = useAtomValue(reviewModeInfoAtom)
 
   const isAIDaily = isAIDailyDictionary(currentDictInfo)
+  const isParagraph = isParagraphDictionary(currentDictInfo)
 
   // Reset current chapter to 0, when currentChapter is greater than chapterCount.
   if (currentChapter >= currentDictInfo.chapterCount) {
@@ -38,7 +40,10 @@ export function useWordList(): UseWordListResult {
     } else if (isReviewMode) {
       newWords = reviewRecord?.words ?? []
     } else if (wordList) {
-      if (isAIDaily) {
+      if (isParagraph) {
+        // 段落词库：每段独立一章
+        newWords = wordList.slice(currentChapter, currentChapter + 1)
+      } else if (isAIDaily) {
         // 按月聚合词表：每个章节 = 一天（固定 15 词），按天偏移切片
         const start = currentChapter * AI_DAILY_WORDS_PER_DAY
         newWords = wordList.slice(start, start + AI_DAILY_WORDS_PER_DAY)
@@ -65,7 +70,7 @@ export function useWordList(): UseWordListResult {
         trans,
       }
     })
-  }, [isFirstChapter, isReviewMode, wordList, reviewRecord?.words, currentChapter, isAIDaily])
+  }, [isFirstChapter, isReviewMode, wordList, reviewRecord?.words, currentChapter, isAIDaily, isParagraph])
 
   return { words, isLoading, error }
 }

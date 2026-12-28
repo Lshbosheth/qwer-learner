@@ -1,5 +1,6 @@
 import type { Dictionary, DictionaryResource } from '@/typings/index'
 import { calcChapterCount } from '@/utils'
+import { isParagraphDictionary } from '@/utils/paragraphDict'
 
 // 中国考试
 const chinaExam: DictionaryResource[] = [
@@ -4320,6 +4321,17 @@ const customDicts: DictionaryResource[] = [
     language: 'en',
     languageCategory: 'sentence',
   },
+  {
+    id: 'xiaona-english-paragraphs',
+    name: '小娜英语课 · 段落',
+    description: '英语课逐日积累的整段阅读练习',
+    category: '个人英语',
+    tags: ['段落'],
+    url: '/dicts/xiaona_english_paragraphs.json',
+    length: 1,
+    language: 'en',
+    languageCategory: 'sentence',
+  },
 ]
 // add-dict:end
 
@@ -4360,8 +4372,8 @@ export const dictionaryResources: DictionaryResource[] = [
 
 export const dictionaries: Dictionary[] = dictionaryResources.map((resource) => ({
   ...resource,
-  // AI 每日词汇按月聚合后，章节 = 当月天数（chapterLabels），其余词库按长度/CHAPTER_LENGTH 计算
-  chapterCount: resource.chapterLabels?.length ?? calcChapterCount(resource.length),
+  // AI 每日词汇按月聚合后，章节 = 当月天数（chapterLabels）；段落词库每段一章；其余词库按长度/CHAPTER_LENGTH 计算
+  chapterCount: isParagraphDictionary(resource) ? resource.length : resource.chapterLabels?.length ?? calcChapterCount(resource.length),
 }))
 
 /**

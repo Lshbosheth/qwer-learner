@@ -1,5 +1,5 @@
+import { getDictionaryUnit, isParagraphDictionary } from '@/utils/paragraphDict'
 import { computeParagraphStats, getParagraphChars, normalizeParagraphText } from '@/utils/paragraphTyping'
-import { mergeReadingParagraphs, parseReadingParagraphs, removeReadingParagraph, upsertReadingParagraph } from '@/utils/readingParagraphs'
 import { describe, expect, it } from 'vitest'
 
 describe('paragraphTyping', () => {
@@ -53,29 +53,12 @@ describe('paragraphTyping', () => {
   })
 })
 
-describe('readingParagraphs', () => {
-  it('解析按日期的段落数组，过滤无效条目', () => {
-    const paragraphs = parseReadingParagraphs([
-      { date: '2026-12-28', title: 'Morning', text: 'Hello world.', trans: ['你好世界。'] },
-      { date: 'bad-date', text: 'ignored' },
-      { date: '2026-12-27', text: '   ' },
-      null,
-    ])
-    expect(paragraphs).toEqual([{ date: '2026-12-28', title: 'Morning', text: 'Hello world.', trans: ['你好世界。'] }])
-  })
-
-  it('同日期覆盖、按日期倒序，并支持删除', () => {
-    const builtin = [{ date: '2026-12-27', text: 'Builtin.' }]
-    const user = [{ date: '2026-12-28', text: 'Today.' }]
-    const merged = mergeReadingParagraphs(builtin, user)
-    expect(merged.map((item) => item.date)).toEqual(['2026-12-28', '2026-12-27'])
-
-    const overridden = mergeReadingParagraphs(builtin, [{ date: '2026-12-27', title: 'New', text: 'User override.' }])
-    expect(overridden).toEqual([{ date: '2026-12-27', title: 'New', text: 'User override.' }])
-
-    const upserted = upsertReadingParagraph(user, { date: '2026-12-28', text: 'Updated.' })
-    expect(upserted).toEqual([{ date: '2026-12-28', text: 'Updated.' }])
-
-    expect(removeReadingParagraph(merged, '2026-12-28')).toEqual(builtin)
+describe('paragraphDict', () => {
+  it('通过「段落」标签识别段落词库并给出量词', () => {
+    expect(isParagraphDictionary({ tags: ['段落'] })).toBe(true)
+    expect(isParagraphDictionary({ tags: ['单词'] })).toBe(false)
+    expect(getDictionaryUnit({ tags: ['段落'], languageCategory: 'sentence' })).toBe('段')
+    expect(getDictionaryUnit({ tags: ['句子'], languageCategory: 'sentence' })).toBe('句')
+    expect(getDictionaryUnit({ tags: ['单词'], languageCategory: 'en' })).toBe('词')
   })
 })

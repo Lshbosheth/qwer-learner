@@ -14,6 +14,8 @@ import {
   wordDictationConfigAtom,
 } from '@/store'
 import { getAIDailyDictionaries, getChapterLabel, isAIDailyDictionary } from '@/utils/aiDaily'
+import { isParagraphDictionary } from '@/utils/paragraphDict'
+import { PARAGRAPH_WPM_CHARS_PER_WORD, normalizeParagraphText } from '@/utils/paragraphTyping'
 import { Transition } from '@headlessui/react'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { useCallback, useContext, useEffect, useMemo } from 'react'
@@ -35,6 +37,7 @@ const ResultScreen = () => {
 
   const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
   const isReviewMode = useAtomValue(isReviewModeAtom)
+  const isParagraphDict = isParagraphDictionary(currentDictInfo)
 
   useEffect(() => {
     // tick a zero timer to calc the stats
@@ -104,6 +107,29 @@ const ResultScreen = () => {
     return `${minuteString}:${secondString}`
   }, [state.timerData.time])
 
+  const paragraphElapsedMs = state.paragraphResult?.elapsedMs ?? Math.max(state.timerData.time, 1) * 1000
+  const paragraphCorrectChars = state.paragraphResult?.correctChars ?? state.chapterData.correctCount
+  const paragraphWrongChars = state.paragraphResult?.wrongChars ?? state.chapterData.wrongCount
+  const paragraphTotalChars =
+    state.paragraphResult?.totalChars ??
+    Math.max(
+      state.chapterData.words.reduce((sum, word) => sum + normalizeParagraphText(word.name).length, 0),
+      paragraphCorrectChars + paragraphWrongChars,
+    )
+  const paragraphAccuracy =
+    paragraphTotalChars > 0 ? Math.round((paragraphCorrectChars / paragraphTotalChars) * 100) : state.timerData.accuracy
+  const paragraphMinutes = Math.max(paragraphElapsedMs, 1) / 60000
+  const paragraphWpm = Math.round(paragraphCorrectChars / PARAGRAPH_WPM_CHARS_PER_WORD / paragraphMinutes)
+  const paragraphCharsPerMinute = Math.round(paragraphCorrectChars / paragraphMinutes)
+  const paragraphTimeString = useMemo(() => {
+    const seconds = Math.max(paragraphElapsedMs, 0) / 1000
+    if (seconds < 60) return `${seconds.toFixed(1)}s`
+    const minutes = Math.floor(seconds / 60)
+    const restSeconds = Math.floor(seconds % 60)
+    return `${minutes}:${restSeconds.toString().padStart(2, '0')}`
+  }, [paragraphElapsedMs])
+  const paragraphMistakeLevel = paragraphAccuracy >= 85 ? 0 : paragraphAccuracy >= 70 ? 1 : 2
+
   const repeatButtonHandler = useCallback(async () => {
     if (isReviewMode) {
       return
@@ -121,13 +147,13 @@ const ResultScreen = () => {
   }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
 
   const dictationButtonHandler = useCallback(async () => {
-    if (isReviewMode) {
+    if (isReviewMode || isParagraphDict) {
       return
     }
 
     setWordDictationConfig((old) => ({ ...old, isOpen: true, openBy: 'auto' }))
     dispatch({ type: TypingStateActionType.REPEAT_CHAPTER, shouldShuffle: randomConfig.isOpen })
-  }, [isReviewMode, setWordDictationConfig, dispatch, randomConfig.isOpen])
+  }, [isReviewMode, isParagraphDict, setWordDictationConfig, dispatch, randomConfig.isOpen])
 
   const nextButtonHandler = useCallback(() => {
     if (isReviewMode) {
@@ -233,22 +259,70 @@ const ResultScreen = () => {
             </button>
             <div className="mt-10 flex flex-row gap-2 overflow-hidden">
               <div className="flex flex-shrink-0 flex-grow-0 flex-col gap-3 px-4 sm:px-1 md:px-2 lg:px-4">
-                <RemarkRing remark={`${state.timerData.accuracy}%`} caption="正确率" percentage={state.timerData.accuracy} />
-                <RemarkRing remark={timeString} caption="章节耗时" />
-                <RemarkRing remark={state.timerData.wpm + ''} caption="WPM" />
+                {isParagraphDict ? (
+                  <>
+                    <RemarkRing remark={`${paragraphAccuracy}%`} caption="准确率" percentage={paragraphAccuracy} />
+                    <RemarkRing remark={paragraphTimeString} caption="用时" />
+                    <RemarkRing remark={paragraphWpm + ''} caption="WPM" />
+                  </>
+                ) : (
+                  <>
+                    <RemarkRing remark={`${state.timerData.accuracy}%`} caption="正确率" percentage={state.timerData.accuracy} />
+                    <RemarkRing remark={timeString} caption="章节耗时" />
+                    <RemarkRing remark={state.timerData.wpm + ''} caption="WPM" />
+                  </>
+                )}
               </div>
               <div className="z-10 ml-6 flex-1 overflow-visible rounded-xl bg-indigo-50 dark:bg-gray-700">
-                <div className="customized-scrollbar z-20 ml-8 mr-1 flex h-80 flex-row flex-wrap content-start gap-4 overflow-y-auto overflow-x-hidden pr-7 pt-9">
-                  {wrongWords.map((word, index) => (
-                    <WordChip key={`${index}-${word.name}`} word={word} />
-                  ))}
-                </div>
-                <div className="align-center flex w-full flex-row justify-start rounded-b-xl bg-indigo-200 px-4 dark:bg-indigo-400">
-                  <ConclusionBar mistakeLevel={mistakeLevel} mistakeCount={wrongWords.length} />
-                </div>
+                {isParagraphDict ? (
+                  <>
+                    <div className="flex h-80 flex-col items-center justify-center gap-5 px-8">
+                      <div className="grid w-full grid-cols-2 gap-4 text-center">
+                        <div className="rounded-xl bg-white/60 px-3 py-4 dark:bg-gray-800/60">
+                          <div className="text-xs text-gray-500 dark:text-gray-400">准确率</div>
+                          <div className="mt-1 text-2xl font-bold text-gray-800 dark:text-gray-100">{paragraphAccuracy}%</div>
+                          <div className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+                            {paragraphCorrectChars} / {paragraphTotalChars} 字符正确
+                          </div>
+                        </div>
+                        <div className="rounded-xl bg-white/60 px-3 py-4 dark:bg-gray-800/60">
+                          <div className="text-xs text-gray-500 dark:text-gray-400">速度</div>
+                          <div className="mt-1 text-2xl font-bold text-gray-800 dark:text-gray-100">{paragraphWpm} WPM</div>
+                          <div className="mt-1 text-xs text-gray-500 dark:text-gray-400">{paragraphCharsPerMinute} 字符/分钟</div>
+                        </div>
+                      </div>
+                      <p className="text-center text-xs leading-relaxed text-gray-500 dark:text-gray-400">
+                        口径：准确率 = 正确字符数 ÷ 总字符数；WPM = 正确字符数 ÷ {PARAGRAPH_WPM_CHARS_PER_WORD} ÷ 用时（分钟），即 5
+                        个字符计为 1 个词；字符/分钟 = 正确字符数 ÷ 用时（分钟）。
+                      </p>
+                    </div>
+                    <div className="align-center flex w-full flex-row justify-start rounded-b-xl bg-indigo-200 px-4 dark:bg-indigo-400">
+                      <div className="flex h-10 flex-row items-center text-sm font-medium text-gray-700">
+                        <span>
+                          {paragraphMistakeLevel === 0
+                            ? `表现不错！${paragraphWrongChars > 0 ? `本段错了 ${paragraphWrongChars} 个字符` : '全对了！'}`
+                            : paragraphMistakeLevel === 1
+                            ? `有些小问题哦，本段错了 ${paragraphWrongChars} 个字符，下一段可以做得更好！`
+                            : `错误太多（${paragraphWrongChars} 个字符），再来一次如何？`}
+                        </span>
+                      </div>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div className="customized-scrollbar z-20 ml-8 mr-1 flex h-80 flex-row flex-wrap content-start gap-4 overflow-y-auto overflow-x-hidden pr-7 pt-9">
+                      {wrongWords.map((word, index) => (
+                        <WordChip key={`${index}-${word.name}`} word={word} />
+                      ))}
+                    </div>
+                    <div className="align-center flex w-full flex-row justify-start rounded-b-xl bg-indigo-200 px-4 dark:bg-indigo-400">
+                      <ConclusionBar mistakeLevel={mistakeLevel} mistakeCount={wrongWords.length} />
+                    </div>
+                  </>
+                )}
               </div>
               <div className="ml-2 flex flex-col items-center justify-end gap-3 text-xl">
-                {!isReviewMode && (
+                {!isReviewMode && !isParagraphDict && (
                   <>
                     <ShareButton />
                     <IexportWords fontSize={18} className="cursor-pointer text-gray-500" onClick={exportWords}></IexportWords>
@@ -259,24 +333,26 @@ const ResultScreen = () => {
             <div className="mt-10 flex w-full justify-center gap-5 px-5 text-xl">
               {!isReviewMode && (
                 <>
-                  <Tooltip content="快捷键：shift + enter">
-                    <button
-                      className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
-                      type="button"
-                      onClick={dictationButtonHandler}
-                      title="默写本章节"
-                    >
-                      默写本章节
-                    </button>
-                  </Tooltip>
+                  {!isParagraphDict && (
+                    <Tooltip content="快捷键：shift + enter">
+                      <button
+                        className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
+                        type="button"
+                        onClick={dictationButtonHandler}
+                        title="默写本章节"
+                      >
+                        默写本章节
+                      </button>
+                    </Tooltip>
+                  )}
                   <Tooltip content="快捷键：space">
                     <button
                       className="my-btn-primary h-12 border-2 border-solid border-gray-300 bg-white text-base text-gray-700 dark:border-gray-700 dark:bg-gray-600 dark:text-white dark:hover:bg-gray-700"
                       type="button"
                       onClick={repeatButtonHandler}
-                      title="重复本章节"
+                      title={isParagraphDict ? '重打本段' : '重复本章节'}
                     >
-                      重复本章节
+                      {isParagraphDict ? '一键重打' : '重复本章节'}
                     </button>
                   </Tooltip>
                 </>
@@ -287,9 +363,9 @@ const ResultScreen = () => {
                     className={`{ isLastChapter ? 'cursor-not-allowed opacity-50' : ''} my-btn-primary h-12 text-base font-bold `}
                     type="button"
                     onClick={nextButtonHandler}
-                    title="下一章节"
+                    title={isParagraphDict ? '下一段' : '下一章节'}
                   >
-                    下一章节
+                    {isParagraphDict ? '下一段' : '下一章节'}
                   </button>
                 </Tooltip>
               )}
