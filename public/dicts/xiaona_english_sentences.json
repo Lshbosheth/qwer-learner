@@ -1102,5 +1102,29 @@
     "trans": [
       "她头痛。"
     ]
+  },
+  {
+    "name": "Let's go to the shop.",
+    "trans": [
+      "咱们去商店吧。"
+    ]
+  },
+  {
+    "name": "Let's read novels tonight.",
+    "trans": [
+      "咱们今晚读小说吧。"
+    ]
+  },
+  {
+    "name": "What about reading novels tonight?",
+    "trans": [
+      "今晚读小说怎么样？"
+    ]
+  },
+  {
+    "name": "What about going to the shop?",
+    "trans": [
+      "去商店怎么样？"
+    ]
   }
 ]

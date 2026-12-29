@@ -1369,5 +1369,45 @@
     "ukphone": "sliːp",
     "example": "You should sleep.",
     "exampleTrans": "你应该睡觉。"
+  },
+  {
+    "name": "let's",
+    "trans": [
+      "咱们一起"
+    ],
+    "usphone": "lets",
+    "ukphone": "lets",
+    "example": "Let's go to the shop.",
+    "exampleTrans": "咱们去商店吧。"
+  },
+  {
+    "name": "what about",
+    "trans": [
+      "……怎么样（提议）"
+    ],
+    "usphone": "wʌt əˈbaʊt",
+    "ukphone": "wɒt əˈbaʊt",
+    "example": "What about reading novels tonight?",
+    "exampleTrans": "今晚读小说怎么样？"
+  },
+  {
+    "name": "reading",
+    "trans": [
+      "读（read 的 ing 形式）"
+    ],
+    "usphone": "ˈriːdɪŋ",
+    "ukphone": "ˈriːdɪŋ",
+    "example": "What about reading novels tonight?",
+    "exampleTrans": "今晚读小说怎么样？"
+  },
+  {
+    "name": "going",
+    "trans": [
+      "去（go 的 ing 形式）"
+    ],
+    "usphone": "ˈɡoʊɪŋ",
+    "ukphone": "ˈɡəʊɪŋ",
+    "example": "What about going to the shop?",
+    "exampleTrans": "去商店怎么样？"
   }
 ]
