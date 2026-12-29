@@ -98,5 +98,255 @@
     "ukphone": "ˈbɜːθdeɪ",
     "example": "My birthday is in December.",
     "exampleTrans": "我的生日在十二月。"
+  },
+  {
+    "name": "go",
+    "trans": [
+      "去；走；离开"
+    ],
+    "usphone": "ɡoʊ",
+    "ukphone": "ɡəʊ",
+    "example": "You must go.",
+    "exampleTrans": "你必须去。"
+  },
+  {
+    "name": "park",
+    "trans": [
+      "公园；停车"
+    ],
+    "usphone": "pɑːrk",
+    "ukphone": "pɑːk",
+    "example": "You mustn't park here.",
+    "exampleTrans": "你不能在这里停车。"
+  },
+  {
+    "name": "care",
+    "trans": [
+      "关心；照顾"
+    ],
+    "usphone": "ker",
+    "ukphone": "keə",
+    "example": "Take care.",
+    "exampleTrans": "保重。"
+  },
+  {
+    "name": "take care",
+    "trans": [
+      "保重；照顾"
+    ],
+    "usphone": "teɪk ker",
+    "ukphone": "teɪk keə",
+    "example": "Take care.",
+    "exampleTrans": "保重。"
+  },
+  {
+    "name": "car",
+    "trans": [
+      "汽车"
+    ],
+    "usphone": "kɑːr",
+    "ukphone": "kɑː",
+    "example": "Park the car.",
+    "exampleTrans": "把车停好。"
+  },
+  {
+    "name": "here",
+    "trans": [
+      "这里"
+    ],
+    "usphone": "hɪr",
+    "ukphone": "hɪə",
+    "example": "You mustn't park here.",
+    "exampleTrans": "你不能在这里停车。"
+  },
+  {
+    "name": "bike",
+    "trans": [
+      "自行车"
+    ],
+    "usphone": "baɪk",
+    "ukphone": "baɪk",
+    "example": "It takes fifteen minutes by bike.",
+    "exampleTrans": "骑车需要十五分钟。"
+  },
+  {
+    "name": "by bike",
+    "trans": [
+      "骑自行车"
+    ],
+    "usphone": "baɪ baɪk",
+    "ukphone": "baɪ baɪk",
+    "example": "It takes fifteen minutes by bike.",
+    "exampleTrans": "骑车需要十五分钟。"
+  },
+  {
+    "name": "anything",
+    "trans": [
+      "任何东西"
+    ],
+    "usphone": "ˈeniθɪŋ",
+    "ukphone": "ˈeniθɪŋ",
+    "example": "You don't have to buy anything.",
+    "exampleTrans": "你不用买任何东西。"
+  },
+  {
+    "name": "everything",
+    "trans": [
+      "所有东西；一切"
+    ],
+    "usphone": "ˈevriθɪŋ",
+    "ukphone": "ˈevriθɪŋ",
+    "example": "Everything.",
+    "exampleTrans": "一切。"
+  },
+  {
+    "name": "bookshop",
+    "trans": [
+      "书店"
+    ],
+    "usphone": "ˈbʊkʃɑːp",
+    "ukphone": "ˈbʊkʃɒp",
+    "example": "Excuse me, how can I get to the bookshop?",
+    "exampleTrans": "请问，我怎么去书店？"
+  },
+  {
+    "name": "bookstore",
+    "trans": [
+      "书店"
+    ],
+    "usphone": "ˈbʊkstɔːr",
+    "ukphone": "ˈbʊkstɔː",
+    "example": "Excuse me, how can I get to the bookstore?",
+    "exampleTrans": "请问，我怎么去书店？"
+  },
+  {
+    "name": "thirty",
+    "trans": [
+      "三十"
+    ],
+    "usphone": "ˈθɜːrti",
+    "ukphone": "ˈθɜːti",
+    "example": "It's thirty yuan.",
+    "exampleTrans": "三十元。"
+  },
+  {
+    "name": "free",
+    "trans": [
+      "有空的；免费的"
+    ],
+    "usphone": "friː",
+    "ukphone": "friː",
+    "example": "Are you free tomorrow?",
+    "exampleTrans": "你明天有空吗？"
+  },
+  {
+    "name": "read",
+    "trans": [
+      "阅读（原形 /riːd/；过去式 /red/）"
+    ],
+    "usphone": "riːd; red",
+    "ukphone": "riːd; red",
+    "example": "I read novels yesterday.",
+    "exampleTrans": "我昨天读了小说。"
+  },
+  {
+    "name": "say",
+    "trans": [
+      "说"
+    ],
+    "usphone": "seɪ",
+    "ukphone": "seɪ",
+    "example": "Could you say that again, please?",
+    "exampleTrans": "你能再说一遍吗？"
+  },
+  {
+    "name": "says",
+    "trans": [
+      "说（say 的第三人称单数）"
+    ],
+    "usphone": "sez",
+    "ukphone": "sez",
+    "example": "Tom says, \"I must go.\"",
+    "exampleTrans": "Tom 说：“我必须去。”"
+  },
+  {
+    "name": "ask",
+    "trans": [
+      "问"
+    ],
+    "usphone": "æsk",
+    "ukphone": "ɑːsk",
+    "example": "Mei asks.",
+    "exampleTrans": "Mei 问。"
+  },
+  {
+    "name": "asks",
+    "trans": [
+      "问（ask 的第三人称单数）"
+    ],
+    "usphone": "æsks",
+    "ukphone": "ɑːsks",
+    "example": "Mei asks.",
+    "exampleTrans": "Mei 问。"
+  },
+  {
+    "name": "understand",
+    "trans": [
+      "理解；明白"
+    ],
+    "usphone": "ˌʌndərˈstænd",
+    "ukphone": "ˌʌndəˈstænd",
+    "example": "I don't understand.",
+    "exampleTrans": "我没听懂。"
+  },
+  {
+    "name": "mean",
+    "trans": [
+      "意思是"
+    ],
+    "usphone": "miːn",
+    "ukphone": "miːn",
+    "example": "What does it mean?",
+    "exampleTrans": "这是什么意思？"
+  },
+  {
+    "name": "hard",
+    "trans": [
+      "努力地"
+    ],
+    "usphone": "hɑːrd",
+    "ukphone": "hɑːd",
+    "example": "I have to work hard on Monday.",
+    "exampleTrans": "我周一得努力工作。"
+  },
+  {
+    "name": "fifty",
+    "trans": [
+      "五十"
+    ],
+    "usphone": "ˈfɪfti",
+    "ukphone": "ˈfɪfti",
+    "example": "Fifty minutes.",
+    "exampleTrans": "五十分钟。"
+  },
+  {
+    "name": "hurry up",
+    "trans": [
+      "快点"
+    ],
+    "usphone": "ˈhɜːri ʌp",
+    "ukphone": "ˈhʌri ʌp",
+    "example": "Hurry up!",
+    "exampleTrans": "快点！"
+  },
+  {
+    "name": "come on",
+    "trans": [
+      "来吧；快点"
+    ],
+    "usphone": "kʌm ɑːn",
+    "ukphone": "kʌm ɒn",
+    "example": "Come on, let's go!",
+    "exampleTrans": "快点，我们走吧！"
   }
 ]
