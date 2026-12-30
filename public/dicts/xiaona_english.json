@@ -1409,5 +1409,35 @@
     "ukphone": "ˈɡəʊɪŋ",
     "example": "What about going to the shop?",
     "exampleTrans": "去商店怎么样？"
+  },
+  {
+    "name": "good idea",
+    "trans": [
+      "好主意"
+    ],
+    "usphone": "ɡʊd aɪˈdiːə",
+    "ukphone": "ɡʊd aɪˈdɪə",
+    "example": "Good idea.",
+    "exampleTrans": "好主意。"
+  },
+  {
+    "name": "how about",
+    "trans": [
+      "……怎么样（提议）"
+    ],
+    "usphone": "haʊ əˈbaʊt",
+    "ukphone": "haʊ əˈbaʊt",
+    "example": "How about going to the shop?",
+    "exampleTrans": "去商店怎么样？"
+  },
+  {
+    "name": "sounds good",
+    "trans": [
+      "听起来不错"
+    ],
+    "usphone": "saʊndz ɡʊd",
+    "ukphone": "saʊndz ɡʊd",
+    "example": "That sounds good.",
+    "exampleTrans": "听起来不错。"
   }
 ]

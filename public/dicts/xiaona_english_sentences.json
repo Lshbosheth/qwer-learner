@@ -1126,5 +1126,29 @@
     "trans": [
       "去商店怎么样？"
     ]
+  },
+  {
+    "name": "Good idea.",
+    "trans": [
+      "好主意。"
+    ]
+  },
+  {
+    "name": "Sorry, I'm tired.",
+    "trans": [
+      "抱歉，我累了。"
+    ]
+  },
+  {
+    "name": "How about going to the shop?",
+    "trans": [
+      "去商店怎么样？"
+    ]
+  },
+  {
+    "name": "That sounds good.",
+    "trans": [
+      "听起来不错。"
+    ]
   }
 ]
