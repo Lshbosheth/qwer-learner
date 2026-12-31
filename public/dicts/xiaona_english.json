@@ -1439,5 +1439,25 @@
     "ukphone": "saʊndz ɡʊd",
     "example": "That sounds good.",
     "exampleTrans": "听起来不错。"
+  },
+  {
+    "name": "why don't we",
+    "trans": [
+      "咱们为什么不……呢（提议）"
+    ],
+    "usphone": "waɪ doʊnt wiː",
+    "ukphone": "waɪ dəʊnt wiː",
+    "example": "Why don't we go to the shop?",
+    "exampleTrans": "咱们为什么不去商店呢？"
+  },
+  {
+    "name": "shall we",
+    "trans": [
+      "咱们……好吗（提议）"
+    ],
+    "usphone": "ʃæl wiː",
+    "ukphone": "ʃæl wiː",
+    "example": "Shall we go to the shop?",
+    "exampleTrans": "咱们去商店好吗？"
   }
 ]

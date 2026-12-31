@@ -1150,5 +1150,29 @@
     "trans": [
       "听起来不错。"
     ]
+  },
+  {
+    "name": "Why don't we go to the shop?",
+    "trans": [
+      "咱们为什么不去商店呢？"
+    ]
+  },
+  {
+    "name": "Why don't we read novels tonight?",
+    "trans": [
+      "咱们为什么不今晚读小说呢？"
+    ]
+  },
+  {
+    "name": "Shall we go to the shop?",
+    "trans": [
+      "咱们去商店好吗？"
+    ]
+  },
+  {
+    "name": "Shall we read novels tonight?",
+    "trans": [
+      "咱们今晚读小说好吗？"
+    ]
   }
 ]
