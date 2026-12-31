@@ -4332,6 +4332,17 @@ const customDicts: DictionaryResource[] = [
     language: 'en',
     languageCategory: 'sentence',
   },
+  {
+    id: 'coding-agent-from-scratch',
+    name: 'Agent From Scratch · 单词',
+    description: '从 agent-from-scratch 源码里挑出的编程与 AI 常用词',
+    category: '编程英语',
+    tags: ['单词'],
+    url: '/dicts/coding_agent_from_scratch.json',
+    length: 40,
+    language: 'en',
+    languageCategory: 'en',
+  },
 ]
 // add-dict:end
 

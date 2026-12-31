@@ -1,0 +1,402 @@
+[
+  {
+    "name": "role",
+    "trans": [
+      "角色；作用"
+    ],
+    "example": "Every message has a role, such as user or assistant.",
+    "exampleTrans": "每条消息都有一个角色，比如 user 或 assistant。",
+    "usphone": "roʊl",
+    "ukphone": "rəʊl"
+  },
+  {
+    "name": "message",
+    "trans": [
+      "消息；信息"
+    ],
+    "example": "Send the message to the model.",
+    "exampleTrans": "把消息发送给模型。",
+    "usphone": "ˈmesɪdʒ",
+    "ukphone": "ˈmesɪdʒ"
+  },
+  {
+    "name": "content",
+    "trans": [
+      "内容"
+    ],
+    "example": "The content of the message is a string.",
+    "exampleTrans": "消息的内容是一个字符串。",
+    "usphone": "ˈkɑːntent",
+    "ukphone": "ˈkɒntent"
+  },
+  {
+    "name": "system",
+    "trans": [
+      "系统"
+    ],
+    "example": "The system message tells the model how to act.",
+    "exampleTrans": "系统消息告诉模型该如何表现。",
+    "usphone": "ˈsɪstəm",
+    "ukphone": "ˈsɪstəm"
+  },
+  {
+    "name": "user",
+    "trans": [
+      "用户"
+    ],
+    "example": "The user asks a question in each turn.",
+    "exampleTrans": "用户在每一轮里提出一个问题。",
+    "usphone": "ˈjuːzər",
+    "ukphone": "ˈjuːzə(r)"
+  },
+  {
+    "name": "assistant",
+    "trans": [
+      "助手；助理"
+    ],
+    "example": "The assistant replies with an answer.",
+    "exampleTrans": "助手回复一个答案。",
+    "usphone": "əˈsɪstənt",
+    "ukphone": "əˈsɪstənt"
+  },
+  {
+    "name": "model",
+    "trans": [
+      "模型"
+    ],
+    "example": "Choose a model before sending the request.",
+    "exampleTrans": "发送请求前先选择一个模型。",
+    "usphone": "ˈmɑːdl",
+    "ukphone": "ˈmɒdl"
+  },
+  {
+    "name": "request",
+    "trans": [
+      "请求"
+    ],
+    "example": "The request contains the model and the messages.",
+    "exampleTrans": "请求里包含模型和消息。",
+    "usphone": "rɪˈkwest",
+    "ukphone": "rɪˈkwest"
+  },
+  {
+    "name": "response",
+    "trans": [
+      "响应；回应"
+    ],
+    "example": "Check the response status before reading the body.",
+    "exampleTrans": "读取响应体之前先检查响应状态。",
+    "usphone": "rɪˈspɑːns",
+    "ukphone": "rɪˈspɒns"
+  },
+  {
+    "name": "choice",
+    "trans": [
+      "选择；选项"
+    ],
+    "example": "The response has a list of choices.",
+    "exampleTrans": "响应里有一个选项列表。",
+    "usphone": "tʃɔɪs",
+    "ukphone": "tʃɔɪs"
+  },
+  {
+    "name": "chat",
+    "trans": [
+      "聊天；对话"
+    ],
+    "example": "Chat history grows with every turn.",
+    "exampleTrans": "聊天记录会随着每一轮增长。",
+    "usphone": "tʃæt",
+    "ukphone": "tʃæt"
+  },
+  {
+    "name": "history",
+    "trans": [
+      "历史；历史记录"
+    ],
+    "example": "We append the new turn to the chat history.",
+    "exampleTrans": "我们把新的一轮追加到聊天记录里。",
+    "usphone": "ˈhɪstri",
+    "ukphone": "ˈhɪstri"
+  },
+  {
+    "name": "turn",
+    "trans": [
+      "（对话的）一轮；轮次"
+    ],
+    "example": "Each turn adds a user message and an assistant message.",
+    "exampleTrans": "每一轮都会加上一条用户消息和一条助手消息。",
+    "usphone": "ˈtɜːrn",
+    "ukphone": "tɜːn"
+  },
+  {
+    "name": "mock",
+    "trans": [
+      "模拟的；模拟"
+    ],
+    "example": "The mock response is used for local tests.",
+    "exampleTrans": "模拟响应用于本地测试。",
+    "usphone": "mɑːk",
+    "ukphone": "mɒk"
+  },
+  {
+    "name": "parse",
+    "trans": [
+      "解析"
+    ],
+    "example": "Parse the JSON and read the assistant text.",
+    "exampleTrans": "解析 JSON 并读出助手文本。",
+    "usphone": "pɑːrs",
+    "ukphone": "pɑːz"
+  },
+  {
+    "name": "invalid",
+    "trans": [
+      "无效的"
+    ],
+    "example": "Throw an error when the response is invalid.",
+    "exampleTrans": "响应无效时抛出错误。",
+    "usphone": "ɪnˈvælɪd",
+    "ukphone": "ɪnˈvælɪd"
+  },
+  {
+    "name": "expected",
+    "trans": [
+      "预期的；期望的"
+    ],
+    "example": "The error says the expected field is missing.",
+    "exampleTrans": "错误信息说缺少预期的字段。",
+    "usphone": "ɪkˈspektɪd",
+    "ukphone": "ɪkˈspektɪd"
+  },
+  {
+    "name": "array",
+    "trans": [
+      "数组"
+    ],
+    "example": "The choices field must be an array.",
+    "exampleTrans": "choices 字段必须是一个数组。",
+    "usphone": "əˈreɪ",
+    "ukphone": "əˈreɪ"
+  },
+  {
+    "name": "object",
+    "trans": [
+      "对象"
+    ],
+    "example": "Each element of the array is an object.",
+    "exampleTrans": "数组里的每个元素都是一个对象。",
+    "usphone": "ˈɑːbdʒekt",
+    "ukphone": "ˈɒbdʒɪkt"
+  },
+  {
+    "name": "string",
+    "trans": [
+      "字符串"
+    ],
+    "example": "The content field should be a string.",
+    "exampleTrans": "content 字段应该是一个字符串。",
+    "usphone": "strɪŋ",
+    "ukphone": "strɪŋ"
+  },
+  {
+    "name": "timeout",
+    "trans": [
+      "超时"
+    ],
+    "example": "Set a timeout so the request does not hang.",
+    "exampleTrans": "设置超时，避免请求一直挂起。",
+    "usphone": "ˈtaɪmaʊt",
+    "ukphone": "ˈtaɪmaʊt"
+  },
+  {
+    "name": "abort",
+    "trans": [
+      "中止；放弃"
+    ],
+    "example": "Call abort when the timer fires.",
+    "exampleTrans": "定时器触发时调用 abort。",
+    "usphone": "əˈbɔːrt",
+    "ukphone": "əˈbɔːt"
+  },
+  {
+    "name": "controller",
+    "trans": [
+      "控制器"
+    ],
+    "example": "The controller cancels the fetch request.",
+    "exampleTrans": "这个控制器会取消 fetch 请求。",
+    "usphone": "kənˈtroʊlər",
+    "ukphone": "kənˈtrəʊlə(r)"
+  },
+  {
+    "name": "fetch",
+    "trans": [
+      "获取；拉取"
+    ],
+    "example": "Use fetch to send the request.",
+    "exampleTrans": "用 fetch 发送请求。",
+    "usphone": "fetʃ",
+    "ukphone": "fetʃ"
+  },
+  {
+    "name": "endpoint",
+    "trans": [
+      "端点；接口地址"
+    ],
+    "example": "Pass the API endpoint as an argument.",
+    "exampleTrans": "把 API 接口地址作为参数传入。",
+    "usphone": "ˈendˌpɔɪnt",
+    "ukphone": "ˈendˌpɔɪnt"
+  },
+  {
+    "name": "header",
+    "trans": [
+      "请求头；标头"
+    ],
+    "example": "Add the API key to the request header.",
+    "exampleTrans": "把 API 密钥加到请求头里。",
+    "usphone": "ˈhedər",
+    "ukphone": "ˈhedə(r)"
+  },
+  {
+    "name": "authorization",
+    "trans": [
+      "授权"
+    ],
+    "example": "The Authorization header carries the API key.",
+    "exampleTrans": "Authorization 请求头携带 API 密钥。",
+    "usphone": "ˌɔːθərəˈzeɪʃn",
+    "ukphone": "ˌɔːθəraɪˈzeɪʃn"
+  },
+  {
+    "name": "bearer",
+    "trans": [
+      "持有者；持票人"
+    ],
+    "example": "The header value starts with Bearer.",
+    "exampleTrans": "这个请求头的值以 Bearer 开头。",
+    "usphone": "ˈberər",
+    "ukphone": "ˈbeərə(r)"
+  },
+  {
+    "name": "method",
+    "trans": [
+      "方法"
+    ],
+    "example": "The request method is POST.",
+    "exampleTrans": "请求方法是 POST。",
+    "usphone": "ˈmeθəd",
+    "ukphone": "ˈmeθəd"
+  },
+  {
+    "name": "body",
+    "trans": [
+      "请求体；正文"
+    ],
+    "example": "Send the request body as JSON.",
+    "exampleTrans": "把请求体以 JSON 发送。",
+    "usphone": "ˈbɑːdi",
+    "ukphone": "ˈbɒdi"
+  },
+  {
+    "name": "signal",
+    "trans": [
+      "信号"
+    ],
+    "example": "Pass the signal to fetch so it can be aborted.",
+    "exampleTrans": "把 signal 传给 fetch，以便中止请求。",
+    "usphone": "ˈsɪɡnəl",
+    "ukphone": "ˈsɪɡnəl"
+  },
+  {
+    "name": "status",
+    "trans": [
+      "状态"
+    ],
+    "example": "Throw an error if the status is not OK.",
+    "exampleTrans": "如果状态不是 OK，就抛出错误。",
+    "usphone": "ˈsteɪtəs",
+    "ukphone": "ˈsteɪtəs"
+  },
+  {
+    "name": "error",
+    "trans": [
+      "错误"
+    ],
+    "example": "Read the error text from the failed response.",
+    "exampleTrans": "从失败的响应里读出错误文本。",
+    "usphone": "ˈerər",
+    "ukphone": "ˈerə(r)"
+  },
+  {
+    "name": "promise",
+    "trans": [
+      "承诺；Promise 对象"
+    ],
+    "example": "The function returns a promise of a string.",
+    "exampleTrans": "这个函数返回一个字符串的 Promise。",
+    "usphone": "ˈprɑːmɪs",
+    "ukphone": "ˈprɒmɪs"
+  },
+  {
+    "name": "async",
+    "trans": [
+      "异步的"
+    ],
+    "example": "Mark the function async so it can await the response.",
+    "exampleTrans": "把函数标记为 async，这样才能 await 响应。",
+    "usphone": "əˈsɪŋk",
+    "ukphone": "əˈsɪŋk"
+  },
+  {
+    "name": "await",
+    "trans": [
+      "等待"
+    ],
+    "example": "Use await to wait for the response.",
+    "exampleTrans": "用 await 等待响应。",
+    "usphone": "əˈweɪt",
+    "ukphone": "əˈweɪt"
+  },
+  {
+    "name": "finally",
+    "trans": [
+      "最终；最后"
+    ],
+    "example": "Clear the timer in the finally block.",
+    "exampleTrans": "在 finally 块里清除定时器。",
+    "usphone": "ˈfaɪnəli",
+    "ukphone": "ˈfaɪnəli"
+  },
+  {
+    "name": "instance",
+    "trans": [
+      "实例"
+    ],
+    "example": "Check if the error is an instance of Error.",
+    "exampleTrans": "检查这个错误是不是 Error 的实例。",
+    "usphone": "ˈɪnstəns",
+    "ukphone": "ˈɪnstəns"
+  },
+  {
+    "name": "default",
+    "trans": [
+      "默认；默认值"
+    ],
+    "example": "The timeout defaults to 30 seconds.",
+    "exampleTrans": "超时时间默认是 30 秒。",
+    "usphone": "dɪˈfɔːlt",
+    "ukphone": "dɪˈfɔːlt"
+  },
+  {
+    "name": "append",
+    "trans": [
+      "追加；附加"
+    ],
+    "example": "Append the new turn to the history.",
+    "exampleTrans": "把新的一轮追加到历史记录里。",
+    "usphone": "əˈpend",
+    "ukphone": "əˈpend"
+  }
+]

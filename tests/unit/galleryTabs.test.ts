@@ -7,6 +7,10 @@ describe('English course gallery tabs', () => {
     expect(getGalleryTabForDictionary({ id: 'xiaobing-english-sentences', languageCategory: 'sentence' })).toBe('xiaobing')
   })
 
+  it('routes Coding dictionaries to the Coding tab', () => {
+    expect(getGalleryTabForDictionary({ id: 'coding-agent-from-scratch', languageCategory: 'en' })).toBe('coding')
+  })
+
   it('preserves Xiaona and AI tabs and other language categories', () => {
     expect(getGalleryTabForDictionary({ id: 'xiaona-english', languageCategory: 'sentence' })).toBe('sentence')
     expect(getGalleryTabForDictionary({ id: 'xiaona-english-sentences', languageCategory: 'sentence' })).toBe('sentence')

@@ -34,3 +34,18 @@ test('English course tabs keep dictionaries separate and restore the active cour
   await xiaona.click()
   await expect(page.getByRole('button', { name: /小娜英语课 · 句子/ })).toBeVisible()
 })
+
+test('Coding tab keeps coding dictionaries separate', async ({ page }) => {
+  await page.goto('/gallery')
+  const closeTip = page.getByLabel('关闭提示')
+  if (await closeTip.isVisible()) await closeTip.click()
+
+  const coding = page.getByRole('radio', { name: /Coding/ })
+  await expect(coding).toBeVisible()
+  await coding.click()
+  await expect(coding).toHaveAttribute('aria-checked', 'true')
+  await page.getByRole('radio', { name: '单词', exact: true }).click()
+  await expect(page.getByRole('button', { name: /Agent From Scratch · 单词/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /小娜英语课/ })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /小冰英语课/ })).toHaveCount(0)
+})

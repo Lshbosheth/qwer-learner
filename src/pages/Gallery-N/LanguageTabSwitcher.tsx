@@ -14,6 +14,7 @@ export const options: LanguageTabOption[] = [
   { id: 'ai', name: 'AI', emoji: '🤖' },
   { id: 'sentence', name: '小娜英语课', emoji: '📖' },
   { id: 'xiaobing', name: '小冰英语课', emoji: '❄️' },
+  { id: 'coding', name: 'Coding', emoji: '💻' },
 ]
 
 export const visibleTabIds: GalleryTabId[] = options.map((option) => option.id)
