@@ -1479,5 +1479,25 @@
     "ukphone": "əˈɡriː",
     "example": "I agree.",
     "exampleTrans": "我同意。"
+  },
+  {
+    "name": "so",
+    "trans": [
+      "这样；如此（I think so 我觉得是）"
+    ],
+    "usphone": "soʊ",
+    "ukphone": "səʊ",
+    "example": "I think so.",
+    "exampleTrans": "我觉得是。"
+  },
+  {
+    "name": "maybe",
+    "trans": [
+      "也许"
+    ],
+    "usphone": "ˈmeɪbi",
+    "ukphone": "ˈmeɪbi",
+    "example": "Maybe we should sleep.",
+    "exampleTrans": "也许咱们应该睡觉。"
   }
 ]

@@ -1198,5 +1198,29 @@
     "trans": [
       "我同意。"
     ]
+  },
+  {
+    "name": "I think so.",
+    "trans": [
+      "我觉得是。"
+    ]
+  },
+  {
+    "name": "I don't think so.",
+    "trans": [
+      "我觉得不是。"
+    ]
+  },
+  {
+    "name": "Maybe we should sleep.",
+    "trans": [
+      "也许咱们应该睡觉。"
+    ]
+  },
+  {
+    "name": "Maybe not.",
+    "trans": [
+      "也许不。"
+    ]
   }
 ]
