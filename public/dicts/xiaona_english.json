@@ -1459,5 +1459,25 @@
     "ukphone": "ʃæl wiː",
     "example": "Shall we go to the shop?",
     "exampleTrans": "咱们去商店好吗？"
+  },
+  {
+    "name": "think",
+    "trans": [
+      "觉得；认为"
+    ],
+    "usphone": "θɪŋk",
+    "ukphone": "θɪŋk",
+    "example": "I think we should sleep.",
+    "exampleTrans": "我觉得咱们应该睡觉。"
+  },
+  {
+    "name": "agree",
+    "trans": [
+      "同意"
+    ],
+    "usphone": "əˈɡriː",
+    "ukphone": "əˈɡriː",
+    "example": "I agree.",
+    "exampleTrans": "我同意。"
   }
 ]

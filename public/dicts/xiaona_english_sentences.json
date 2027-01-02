@@ -1174,5 +1174,29 @@
     "trans": [
       "咱们今晚读小说好吗？"
     ]
+  },
+  {
+    "name": "I think we should sleep.",
+    "trans": [
+      "我觉得咱们应该睡觉。"
+    ]
+  },
+  {
+    "name": "I don't think we should go.",
+    "trans": [
+      "我觉得咱们不应该去。"
+    ]
+  },
+  {
+    "name": "What do you think?",
+    "trans": [
+      "你觉得呢？"
+    ]
+  },
+  {
+    "name": "I agree.",
+    "trans": [
+      "我同意。"
+    ]
   }
 ]
