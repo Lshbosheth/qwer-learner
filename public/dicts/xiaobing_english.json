@@ -348,5 +348,16 @@
     "ukphone": "kʌm ɒn",
     "example": "Come on, let's go!",
     "exampleTrans": "快点，我们走吧！"
+  },
+  {
+    "name": "appreciate",
+    "trans": [
+      "感谢；感激",
+      "欣赏；重视"
+    ],
+    "usphone": "əˈpriːʃieɪt",
+    "ukphone": "əˈpriːʃieɪt",
+    "example": "I'd appreciate your feedback.",
+    "exampleTrans": "我很希望听听你的反馈。"
   }
 ]
